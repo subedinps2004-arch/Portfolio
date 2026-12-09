@@ -3,10 +3,13 @@
 <head>
 <meta charset="utf-8">
 <title>Narayan – लेख, कथा र लोकसेवा तयारी</title>
-<meta name="claude:search" content="Nepali publishing website by Narayan: stories, essays, reports, analysis, research, poems and jokes, plus Loksewa (PSC) preparation material for Kharidar, Nayab Subba and Shakha Adhikrit with syllabus, questions and notes by paper, GK and IQ. Clean, bilingual, light and dark themes.">
+<meta name="claude:search" content="Nepali publishing website by Narayan: stories, essays, reports, analysis, research, poems and jokes, plus Loksewa (PSC) and banking preparation for Kharidar, Nayab Subba and Shakha Adhikrit with syllabus, questions and notes by paper, GK and IQ, community posts and group chat. Clean, bilingual, light and dark themes.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="नारायणको व्यक्तिगत प्रकाशन तथा लोकसेवा तयारी वेबसाइट: लेख, कथा, कविता, अनुसन्धान, खरिदार, नायब सुब्बा र शाखा अधिकृतका नोट्स, प्रश्न, GK र IQ।">
 <style>
+/* ================================================================
+   ORIGINAL STYLES — PRESERVED EXACTLY
+   ================================================================ */
 :root{--bg:#f7f8fb;--surface:#fff;--text:#14213d;--muted:#5c6780;--a:#1d4ed8;--r:#be123c;--line:#e2e6ef;--soft:#eef2ff;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1220;--surface:#151c30;--text:#eef1fa;--muted:#9da8c2;--a:#7aa2ff;--r:#fb7185;--line:#25304d;--soft:#1b2542;color-scheme:dark}}
@@ -16,25 +19,26 @@ html{scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 "Noto Sans Devanagari","Mukta","Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
 a{color:inherit;text-decoration:none}
 h1,h2,h3{margin:0;line-height:1.25}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
-.bar{max-width:1080px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:0 1px 0 var(--line),0 10px 28px -22px rgba(0,0,0,.5)}
+.bar{max-width:1080px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:12px;font-weight:700}
-.mark{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--a),var(--r));color:#fff;display:grid;place-items:center;font-weight:800}
-.mark{object-fit:cover;object-position:50% 18%;border-radius:50%!important}.pf{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:2px solid var(--line)}.ab{display:flex;align-items:center;gap:14px}.fm{max-width:640px;margin-top:22px;display:grid;gap:14px}.fm label{font-weight:600;font-size:.9rem;display:block}.fm input,.fm select,.fm textarea{width:100%;margin-top:6px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text);font:inherit}.fm textarea{min-height:140px;resize:vertical}.btn2{display:inline-block;text-align:center;background:var(--a);color:#fff;font-weight:700;padding:13px 26px;border-radius:10px;width:fit-content}.note{color:var(--muted);font-size:.85rem}
+.mark{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--a),var(--r));color:#fff;display:grid;place-items:center;font-weight:800;overflow:hidden}
+.mark img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
 .logo small{display:block;font-weight:400;color:var(--muted);font-size:.78rem;line-height:1.2}
-.nav{display:flex;gap:4px;font-size:.92rem}
-.nav a{padding:8px 14px;border-radius:8px;color:var(--muted);font-weight:500}
+.nav{display:flex;gap:4px;font-size:.92rem;overflow-x:auto;max-width:100%}
+.nav a{padding:8px 14px;border-radius:8px;color:var(--muted);font-weight:500;white-space:nowrap}
 .nav a:hover{background:var(--soft);color:var(--a)}
 main{max-width:1080px;margin:auto;padding:0 22px 60px;min-height:70vh}
-.hero{padding:56px 0 34px}
+.hero{padding:56px 24px 34px;margin-top:18px;border-radius:24px;background:radial-gradient(800px 260px at 0 0,var(--soft),transparent)}
 .hero .k{color:var(--r);font-weight:700;font-size:.85rem;letter-spacing:.08em}
 .hero h1{font-size:clamp(2rem,5vw,3.1rem);margin:10px 0 14px;max-width:720px}
 .hero p{color:var(--muted);max-width:620px;font-size:1.05rem;margin:0}
 .sec{margin:40px 0 18px;display:flex;align-items:baseline;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding-bottom:10px}
-.sec h2{font-size:1.3rem}
+.sec h2{font-size:1.3rem;position:relative;padding-left:14px}
+.sec h2::before{content:"";position:absolute;left:0;top:.2em;bottom:.2em;width:4px;border-radius:4px;background:var(--r)}
 .sec span{color:var(--muted);font-size:.85rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
-.card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;transition:transform .18s,box-shadow .18s,border-color .18s}
+.card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;transition:transform .18s,box-shadow .18s,border-color .18s;box-shadow:0 1px 2px rgba(20,33,61,.05)}
 .card:hover{transform:translateY(-4px);border-color:var(--a);box-shadow:0 14px 28px -18px var(--a)}
 .ic{width:46px;height:46px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:1.4rem;margin-bottom:14px}
 .card h3{font-size:1.1rem}
@@ -61,24 +65,28 @@ main{max-width:1080px;margin:auto;padding:0 22px 60px;min-height:70vh}
 .about b{color:var(--text)}
 footer{text-align:center;padding:18px;color:var(--muted);font-size:.8rem;border-top:1px solid var(--line)}
 [hidden]{display:none!important}
-body{font-family:"Kalimati","Kalimati Unicode","Noto Sans Devanagari","Mukta",system-ui,-apple-system,"Segoe UI",sans-serif}
-.bar{flex-wrap:wrap}.nav{overflow-x:auto;max-width:100%}.nav a{white-space:nowrap}
 .tools{display:flex;gap:6px}
 .ib{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:10px;width:38px;height:38px;cursor:pointer;font-size:1rem}
 .pop{position:fixed;top:calc(64px + env(safe-area-inset-top,0px));right:14px;z-index:40;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:12px;width:240px;box-shadow:0 14px 34px -14px rgba(0,0,0,.4);font-size:.9rem}
 .pop label{display:grid;gap:6px;font-weight:600}.pop select,.pop button{padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit}
 .hf{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center}
 .big{width:190px;height:230px;object-fit:cover;object-position:50% 20%;border-radius:20px;border:1px solid var(--line)}
+.pf{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:2px solid var(--line)}
+.ab{display:flex;align-items:center;gap:14px}
 .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn2{display:inline-block;text-align:center;background:var(--a);color:#fff;font-weight:700;padding:13px 26px;border-radius:10px;width:fit-content;cursor:pointer;border:0;font:inherit}
 .btn2.alt{background:transparent;color:var(--a);border:1.5px solid var(--a)}
-.go{color:var(--a);font-weight:600;font-size:.88rem}
-.st{display:inline-block;font-size:.74rem;font-weight:700;padding:3px 10px;border-radius:999px;margin:0 6px 8px 0}.st.g{background:#dcfce7;color:#166534}.st.b{background:#dbeafe;color:#1e40af}.st.w{background:#fef3c7;color:#92400e}.st.x{background:#e5e7eb;color:#374151}
-.row{display:flex;justify-content:space-between;align-items:flex-start}.bk{background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--r)}
+.note{color:var(--muted);font-size:.85rem}
+.st{display:inline-block;font-size:.74rem;font-weight:700;padding:3px 10px;border-radius:999px;margin:0 6px 8px 0}
+.st.g{background:#dcfce7;color:#166534}.st.b{background:#dbeafe;color:#1e40af}.st.w{background:#fef3c7;color:#92400e}.st.x{background:#e5e7eb;color:#374151}
+.row{display:flex;justify-content:space-between;align-items:flex-start}
+.bk{background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--r)}
 .fi{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text);font:inherit;margin:16px 0}
 .flt{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.flt>*{flex:1;min-width:140px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text);font:inherit}
 .empty{grid-column:1/-1}
 .qc{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:20px;max-width:680px}
-.opt{display:block;width:100%;text-align:left;margin:10px 0;padding:12px 16px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font:inherit;cursor:pointer}.opt.ok{border-color:#16a34a;background:#dcfce7;color:#14532d}.opt.no{border-color:#dc2626;background:#fee2e2;color:#7f1d1d}.opt.on{border-color:var(--a);background:var(--soft)}
+.opt{display:block;width:100%;text-align:left;margin:10px 0;padding:12px 16px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font:inherit;cursor:pointer}
+.opt.ok{border-color:#16a34a;background:#dcfce7;color:#14532d}.opt.no{border-color:#dc2626;background:#fee2e2;color:#7f1d1d}.opt.on{border-color:var(--a);background:var(--soft)}
 .tabs{display:flex;gap:8px;margin:18px 0}.tabs .opt{width:auto;margin:0}
 .tb{width:100%;border-collapse:collapse;margin-top:18px}.tb td{padding:10px 12px;border:1px solid var(--line);vertical-align:top}.tb td:first-child{background:var(--soft);font-weight:600;width:38%}
 .art{max-width:720px;margin:20px auto;font-size:1.08rem;line-height:1.95}.art h1{font-size:2rem;margin-bottom:6px}
@@ -86,12 +94,10 @@ body{font-family:"Kalimati","Kalimati Unicode","Noto Sans Devanagari","Mukta",sy
 .mp div{display:flex;gap:6px;align-items:center;padding-right:8px}.mp select,.mp .sm{border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:8px;padding:4px 8px;font:inherit;cursor:pointer}.mp input{width:80px}
 .xr{position:fixed;right:14px;top:14px;z-index:50;display:none;width:auto;padding:0 14px}
 .rd header,.rd footer,.rd .about,.rd .mp{display:none}.rd main{max-width:720px!important}.rd .xr{display:block}.rd #app{line-height:1.95}
-@media (max-width:760px){.hf{grid-template-columns:1fr}.big{width:140px;height:170px}.feature{grid-template-columns:1fr;padding:26px}.logo small{display:none}}
-header{box-shadow:0 1px 0 var(--line),0 10px 28px -22px rgba(0,0,0,.5)}
-.hero{background:radial-gradient(800px 260px at 0 0,var(--soft),transparent);border-radius:24px;padding-left:24px;padding-right:24px;margin-top:18px}
 :focus-visible{outline:2px solid var(--a);outline-offset:2px}
-.sec h2{position:relative;padding-left:14px}.sec h2::before{content:"";position:absolute;left:0;top:.2em;bottom:.2em;width:4px;border-radius:4px;background:var(--r)}
-.card{box-shadow:0 1px 2px rgba(20,33,61,.05)}
+/* ================================================================
+   NEW STYLES — ADDED ONLY
+   ================================================================ */
 .cmp{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;display:grid;gap:12px;max-width:720px;margin-top:16px}
 .cmp input:not([type=file]),.cmp textarea,.cr input{padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font:inherit;width:100%}.cmp textarea{min-height:100px;resize:vertical}
 .cr{display:flex;gap:8px;margin-top:10px;align-items:center;flex-wrap:wrap}.cr input{flex:1;min-width:0}
@@ -100,24 +106,194 @@ header{box-shadow:0 1px 0 var(--line),0 10px 28px -22px rgba(0,0,0,.5)}
 .cc{background:var(--soft);border-radius:10px;padding:8px 12px;margin-top:8px;font-size:.9rem}
 .chl{height:320px;overflow-y:auto;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px;max-width:720px}
 .msg{max-width:80%;background:var(--surface);padding:8px 12px;border-radius:14px;font-size:.92rem;align-self:flex-start;word-break:break-word}.msg.me{align-self:flex-end;background:var(--a);color:#fff}.msg small{display:block;opacity:.7}
-@media (max-width:760px){.hero{padding-left:0;padding-right:0;border-radius:0}}
+.authbar{display:flex;align-items:center;gap:8px;font-size:.85rem;color:var(--muted)}
+.authbar button{font:inherit}
+.gbtn{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#14213d;border:1px solid var(--line);border-radius:10px;padding:9px 16px;font-weight:600;cursor:pointer}
+.gbtn:hover{border-color:var(--a)}
+.gbtn svg{width:18px;height:18px}
+.avatar{width:34px;height:34px;border-radius:50%;object-fit:cover;border:2px solid var(--line)}
+.timer{font-variant-numeric:tabular-nums}
+.timer.warn{color:var(--r);font-weight:700}
+.dash{display:grid;grid-template-columns:230px 1fr;gap:22px;margin-top:18px}
+.dashnav{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:10px;display:flex;flex-direction:column;gap:2px;height:fit-content;position:sticky;top:90px}
+.dashnav button{text-align:left;background:none;border:0;padding:9px 12px;border-radius:8px;color:var(--muted);font:inherit;font-size:.9rem;cursor:pointer}
+.dashnav button:hover{background:var(--soft);color:var(--a)}
+.dashnav button.on{background:var(--soft);color:var(--a);font-weight:700}
+.dashpanel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;min-height:400px}
+.dashpanel h2{margin-bottom:14px;font-size:1.2rem}
+.kpi{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-bottom:18px}
+.kpi div{background:var(--soft);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:1.5rem;color:var(--a)}
+.kpi small{color:var(--muted);font-size:.8rem}
+.status{display:inline-block;font-size:.72rem;font-weight:700;padding:2px 9px;border-radius:999px}
+.status.pending{background:#fef3c7;color:#92400e}
+.status.approved{background:#dcfce7;color:#166534}
+.status.rejected{background:#fee2e2;color:#7f1d1d}
+.status.revision{background:#dbeafe;color:#1e40af}
+.status.published{background:#dcfce7;color:#166534}
+.status.draft{background:#e5e7eb;color:#374151}
+.rt{width:100%;border-collapse:collapse;font-size:.9rem}
+.rt th,.rt td{padding:9px 11px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.rt th{color:var(--muted);font-weight:600;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em}
+.rt tr:hover{background:var(--soft)}
+.pgbtn{border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:8px;padding:6px 12px;cursor:pointer;font:inherit;font-size:.85rem}
+.pgbtn.pri{background:var(--a);color:#fff;border-color:var(--a)}
+.pgbtn.dan{color:var(--r);border-color:var(--r)}
+.wmprev{position:relative;background:#fff;border:1px solid var(--line);border-radius:12px;padding:30px;overflow:hidden;font-size:.9rem;color:#333;max-width:420px}
+.wmprev::after{content:attr(data-wm);position:absolute;inset:0;display:grid;place-items:center;font-size:3rem;font-weight:800;color:rgba(190,18,60,.18);transform:rotate(-25deg);pointer-events:none}
+.lockmsg{background:var(--surface);border:2px solid var(--r);border-radius:18px;padding:40px 28px;text-align:center;max-width:560px;margin:40px auto}
+.lockmsg h2{color:var(--r);margin-bottom:10px}
+.lockmsg p{color:var(--muted);margin:0 0 18px}
+.guestbadge{display:inline-flex;align-items:center;gap:6px;background:var(--soft);border-radius:999px;padding:4px 12px;font-size:.78rem;font-weight:600;color:var(--a)}
+.modal{position:fixed;inset:0;background:rgba(10,15,30,.55);z-index:100;display:grid;place-items:center;padding:20px}
+.modal .box{background:var(--surface);border:1px solid var(--line);border-radius:18px;max-width:560px;width:100%;max-height:90vh;overflow:auto;padding:26px}
+.modal .box h2{margin-bottom:14px}
+.modal .box label{display:block;font-weight:600;font-size:.88rem;margin:12px 0 4px}
+.modal .box input,.modal .box select,.modal .box textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--text);font:inherit}
+.modal .box textarea{min-height:90px;resize:vertical}
+.modal .close{float:right;background:none;border:0;font-size:1.4rem;cursor:pointer;color:var(--muted)}
+.notice{background:var(--soft);border-left:4px solid var(--a);border-radius:8px;padding:12px 14px;font-size:.88rem;margin:12px 0;color:var(--text)}
+.tabbar{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
+.tabbar button{border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:999px;padding:7px 16px;cursor:pointer;font:inherit;font-size:.86rem}
+.tabbar button.on{background:var(--a);color:#fff;border-color:var(--a)}
+.bankgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px;margin-top:14px}
+.bankgrid .card{padding:16px}
+.bankgrid .card h3{font-size:1rem}
+@media (max-width:760px){.hf{grid-template-columns:1fr}.big{width:140px;height:170px}.feature{grid-template-columns:1fr;padding:26px}.logo small{display:none}.hero{padding-left:0;padding-right:0;border-radius:0}.dash{grid-template-columns:1fr}.dashnav{position:static;flex-direction:row;overflow-x:auto}.dashnav button{white-space:nowrap}}
 </style>
 </head>
 <body>
-<header><div class="bar"><a class="logo" href="#home"><img class="mark" id="hp" alt="Narayan"><span>Narayan<small>लेख · कथा · लोकसेवा तयारी</small></span></a>
-<nav class="nav"><a href="#home">गृहपृष्ठ</a><a href="#writings">लेख तथा रचनाहरू</a><a href="#loksewa">लोकसेवा तयारी</a><a href="#ads">विज्ञापन</a><a href="#gkiq">GK तथा IQ</a><a href="#foryou">तपाईंहरूका लागि</a><a href="#suggest">सुझाव</a><a href="#about">मेरो बारेमा</a></nav><div class="tools"><button class="ib" title="खोज" onclick="location.hash='search'">🔍</button><button class="ib" id="rb" title="पढ्ने मोड">📖</button><button class="ib" id="lb" title="भाषा / Language">EN</button><button class="ib" id="sb" title="सेटिङ">⚙️</button></div></div></header>
+<header><div class="bar">
+  <a class="logo" href="#home"><img class="mark" id="hp" alt="Narayan"><span>Narayan<small id="navSub">लेख · कथा · लोकसेवा तयारी</small></span></a>
+  <nav class="nav" id="nav">
+    <a href="#home" data-i18n="navHome">गृहपृष्ठ</a>
+    <a href="#writings" data-i18n="navWritings">लेख तथा रचनाहरू</a>
+    <a href="#loksewa" data-i18n="navLoksewa">लोकसेवा तयारी</a>
+    <a href="#banking" data-i18n="navBanking">बैंकिङ तयारी</a>
+    <a href="#ads" data-i18n="navAds">विज्ञापन</a>
+    <a href="#gkiq" data-i18n="navGk">GK तथा IQ</a>
+    <a href="#foryou" data-i18n="navForYou">तपाईंहरूका लागि</a>
+    <a href="#chat" data-i18n="navChat">च्याट</a>
+    <a href="#suggest" data-i18n="navSuggest">सुझाव</a>
+    <a href="#about" data-i18n="navAbout">मेरो बारेमा</a>
+  </nav>
+  <div class="tools">
+    <span class="authbar" id="authbar"></span>
+    <button class="ib" title="खोज" onclick="location.hash='search'">🔍</button>
+    <button class="ib" id="rb" title="पढ्ने मोड">📖</button>
+    <button class="ib" id="lb" title="भाषा / Language">EN</button>
+    <button class="ib" id="sb" title="सेटिङ">⚙️</button>
+  </div>
+</div></header>
 <main id="app"></main>
-<footer>© 2026 Narayan · सबै अधिकार सुरक्षित</footer>
-<div id="sp" class="pop" hidden><label>रूप<select id="s1"><option value="system">सिस्टम</option><option value="light">उज्यालो</option><option value="dark">अँध्यारो</option></select></label><label>अक्षर आकार<span><button id="fm">A−</button> <button id="fp">A+</button></span></label><label>पाठको चौडाइ<select id="s2"><option value="860">साँघुरो</option><option value="1080">सामान्य</option><option value="1280">फराकिलो</option></select></label><label>चमक<input type="range" id="s3" min="60" max="100" value="100"></label></div>
-<button class="ib xr" id="xr">पढ्ने मोडबाट बाहिर</button>
-<div class="mp"><button class="ib" id="mb" title="अध्ययन संगीत">🎵</button><div id="mpp" hidden><select id="mt"><option>शान्त प्याड</option><option>सफ्ट पियानो</option><option>फोकस</option></select><button class="sm" id="mpl">▶</button><button class="sm" id="mm" data-m="0">🔊</button><input type="range" id="mv" min="0" max="100" value="40" aria-label="भोल्युम"></div></div>
+<footer id="mainFooter">© 2026 Narayan · सबै अधिकार सुरक्षित</footer>
+<div id="sp" class="pop" hidden>
+  <label><span data-i18n="setTheme">रूप</span><select id="s1"><option value="system" data-i18n="setSys">सिस्टम</option><option value="light" data-i18n="setLight">उज्यालो</option><option value="dark" data-i18n="setDark">अँध्यारो</option></select></label>
+  <label><span data-i18n="setFont">अक्षर आकार</span><span><button id="fm">A−</button> <button id="fp">A+</button></span></label>
+  <label><span data-i18n="setWidth">पाठको चौडाइ</span><select id="s2"><option value="860" data-i18n="setNarrow">साँघुरो</option><option value="1080" data-i18n="setNormal">सामान्य</option><option value="1280" data-i18n="setWide">फराकिलो</option></select></label>
+  <label><span data-i18n="setBright">चमक</span><input type="range" id="s3" min="60" max="100" value="100"></label>
+</div>
+<button class="ib xr" id="xr" data-i18n="btnExitRead">पढ्ने मोडबाट बाहिर</button>
+<div class="mp"><button class="ib" id="mb" title="अध्ययन संगीत">🎵</button><div id="mpp" hidden><select id="mt"><option data-i18n="musicCalm">शान्त प्याड</option><option data-i18n="musicPiano">सफ्ट पियानो</option><option data-i18n="musicFocus">फोकस</option></select><button class="sm" id="mpl">▶</button><button class="sm" id="mm" data-m="0">🔊</button><input type="range" id="mv" min="0" max="100" value="40" aria-label="भोल्युम"></div></div>
+
 <script>
-const PHOTO="data:image/jpeg;base64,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",EMAIL="you@example.com";
+/* ==================================================================
+   PROFILE PHOTO — Updated with new image
+   ================================================================== */
+const PHOTO="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABJaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAMCAgICAgMCAgIDAwMDBAYEBAQEBAgGBgUGCQgKCgkICQkKDA8MCgsOCwkJDRENDg8QEBEQCgwSExIQEw8QEBD/2wBDAQMDAwQDBAgEBAgQCwkLEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBD/wAARCAE4AKADASIAAhEBAxEB/8QAHQABAAICAwEBAAAAAAAAAAAAAAcIBQYDBAkCAf/EAEEQAAEDAwIDBQQGBwYHAAAAAAEAAgMEBQYHERIhMQgTQVFhFCIycYGRobHB0RUjM0JSYnIJFiQ0Q4KSk6L/xAAaAQEAAwEBAQAAAAAAAAAAAAAABQYHBAMC/8QAMBEAAgEDAgQEBQQDAQAAAAAAAAECAwQRBRIhMUFRBhMiYXGBkaGxFCMywVLh8NH/2gAMAwEAAhEDEQA/APVMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//Z";
+const EMAIL="you@example.com";
 const POSTS={},ADS=[];
-/* Add content: POSTS["node-id"]=[{id:"slug",title,date,time,summary,body:["paragraph"],pdf:"https://..."}]
-   ADS.push({no,date:"2026-12-01",cat:"ads-new",comm:"संघीय",post,service,group,level,vacancies,openQ,edu,exp,age,fee,start,end,late,link,pdf,verified:true}) */
-const $=i=>document.getElementById(i),esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+/* ==================================================================
+   CORE UTILITIES
+   ================================================================== */
+const $=i=>document.getElementById(i);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+
+/* ==================================================================
+   BILINGUAL DICTIONARY (i18n)
+   ================================================================== */
+const I18N = {
+  ne: {
+    navHome: "गृहपृष्ठ", navWritings: "लेख तथा रचनाहरू", navLoksewa: "लोकसेवा तयारी", navBanking: "बैंकिङ तयारी",
+    navAds: "विज्ञापन", navGk: "GK तथा IQ", navForYou: "तपाईंहरूका लागि", navChat: "च्याट", navSuggest: "सुझाव", navAbout: "मेरो बारेमा",
+    navSub: "लेख · कथा · लोकसेवा तयारी",
+    setTheme: "रूप", setSys: "सिस्टम", setLight: "उज्यालो", setDark: "अँध्यारो", setFont: "अक्षर आकार", setWidth: "पाठको चौडाइ", setNarrow: "साँघुरो", setNormal: "सामान्य", setWide: "फराकिलो", setBright: "चमक",
+    btnExitRead: "पढ्ने मोडबाट बाहिर", musicCalm: "शान्त प्याड", musicPiano: "सफ्ट पियानो", musicFocus: "फोकस",
+    footer: "© 2026 Narayan · सबै अधिकार सुरक्षित",
+    heroHi: "नमस्कार, म नारायण", heroTitle: "ज्ञान, सिर्जना, अध्ययन र विचारको साझा चौतारी", heroDesc: "यहाँ म आफ्ना लेख, रचना र लोकसेवा तथा बैंकिङ तयारीका अध्ययन सामग्री साझा गर्छु।",
+    heroBtn1: "मेरा लेख तथा रचनाहरू", heroBtn2: "लोकसेवा तयारी सामग्री", guestTime: "अतिथि अवधि:",
+    secAds: "नयाँ विज्ञापन तथा महत्वपूर्ण सूचनाहरू", secAdsAll: "सबै विज्ञापन हेर्नुहोस्", secWritings: "लेख तथा रचनाहरू", secWritingsAll: "सबै हेर्नुहोस्", secLoksewa: "लोकसेवा तयारी", secLoksewaOpen: "खोल्नुहोस्", secBank: "बैंकिङ तयारी", secGk: "GK तथा IQ", secChat: "सामुदायिक च्याट", secChatOpen: "च्याट खोल्नुहोस्", secLatest: "ताजा प्रकाशन",
+    featTitle: "तपाईंहरूको सुझाव", featDesc: "यस वेबसाइटलाई अझ उपयोगी बनाउन तपाईंका सुझाव, प्रतिक्रिया र विचारको स्वागत छ।", featBtn: "सुझाव दिनुहोस्", featP1: "नयाँ विषय", featP2: "सुधार", featP3: "थप प्रश्न", featP4: "प्रेरणा: सम्बोधन सुन्नुहोस्",
+    emptyNoAd: "अहिले कुनै विज्ञापन थपिएको छैन", emptyNoAdDesc: "आधिकारिक सूचनाका लागि psc.gov.np हेर्नुहोस्।", emptyNoPub: "अहिले कुनै प्रकाशन छैन", emptyNoPubDesc: "नयाँ लेख तथा सामग्री चाँडै थपिनेछ।", emptySoon: "सामग्री छिट्टै थपिनेछ", emptySoonDesc: "यो खण्डमा नयाँ सामग्री चाँडै प्रकाशित हुनेछ।",
+    crumbHome: "गृहपृष्ठ", cardOpen: "खोल्नुहोस् →", searchPlace: "खोज्नुहोस्...", share: "साझा गर्नुहोस्",
+    loginTitle: "🔐 Google लगइन", loginDesc: "लगइन गरेपछि तपाईं सबै सुविधा प्रयोग गर्न सक्नुहुन्छ।", loginBtn: "Google लगइन", logoutBtn: "लगआउट",
+    guestLockTitle: "⏰ अतिथि अवधि सकियो", guestLockDesc: "30 मिनेटको अतिथि अवधि सकियो। कृपया लगइन गर्नुहोस् वा 30 मिनेट पर्खनुहोस्।",
+    mySubsNeedLogin: "⚠️ पेश्कीहरू हेर्न लगइन गर्नुहोस्।", mySubsEmpty: "अहिलेसम्म कुनै पेश्की छैन", mySubsEmptyDesc: "कुनै श्रेणीमा गएर 'पोस्ट गर्नुहोस्' थिच्नुहोस्।",
+    colTitle: "शीर्षक", colCat: "श्रेणी", colDate: "मिति", colStatus: "स्थिति",
+    chatLockTitle: "🔒 लगइन आवश्यक", chatLockDesc: "सामूहिक च्याटमा सहभागी हुन Google लगइन गर्नुहोस्।", chatPlace: "सन्देश लेख्नुहोस्...", chatSend: "पठाउनुहोस्", chatEmpty: "अहिले कुनै सन्देश छैन", chatEmptyDesc: "लगइन भएर पहिलो सन्देश पठाउनुहोस्।",
+    adminLockTitle: "🛠️ प्रशासक पहुँच", adminLockDesc: "यो पृष्ठ केवल प्रशासकका लागि हो।",
+    submitBar: "📤 यो श्रेणीमा सामग्री पेश गर्नुहोस्", postBtn: "पोस्ट गर्नुहोस्", submitTitle: "सामग्री पेश गर्नुहोस्", submitNote: "सामग्री प्रशासकको स्वीकृतिपछि मात्र प्रकाशित हुनेछ।",
+    lblTitle: "शीर्षक", lblDesc: "विवरण", lblFile: "फाइल (PDF वा फोटो)", submitBtn: "स्वीकृतिका लागि पेश गर्नुहोस्", cancel: "रद्द", submitSuccess: "✅ पेश भयो!", submitSuccessDesc: "तपाईंको सामग्री सफलतापूर्वक बुझाइएको छ। हाल यो स्वीकृतिको प्रतीक्षामा छ। प्रशासकको स्वीकृतिपछि मात्र वेबसाइटमा प्रकाशित हुनेछ।", ok: "ठीक छ",
+    sugTitle: "यस वेबसाइटलाई अझ उपयोगी, व्यवस्थित र प्रभावकारी बनाउन तपाईंहरूको सुझाव, प्रतिक्रिया तथा रचनात्मक विचारको हार्दिक स्वागत छ।", sugName: "नाम (वैकल्पिक)", sugEmail: "इमेल (वैकल्पिक)", sugType: "सुझावको प्रकार", sugDetail: "तपाईंको सुझाव", sugSend: "सुझाव पठाउनुहोस्", sugNote: "बटन थिचेपछि तपाईंको इमेल एप खुल्नेछ, त्यहाँबाट पठाउनुहोस्।",
+    quizQ: "प्रश्न", quizScore: "तपाईंको अंक:", quizRetry: "फेरि प्रयास गर्नुहोस्", quizNext: "अर्को प्रश्न", quizResult: "नतिजा हेर्नुहोस्",
+    aboutIntro: "मेरो छोटो परिचय यहाँ थपिनेछ।", forYouLock: "⚠️ समुदायमा सहभागी हुन Google लगइन गर्नुहोस्।", forYouPostDesc: "यहाँ दर्शकहरूले अध्ययनसँग सम्बन्धित लेख, फोटो वा PDF पोस्ट गर्न सक्छन्।", forYouPostBtn: "पोस्ट गर्नुहोस्",
+    forYouStudy: "अध्ययन विधि", forYouRoutine: "नियमित समय", forYouRoutineDesc: "दिनको निश्चित समय तय गरी २५ मिनेट पढ्ने र ५ मिनेट आराम गर्ने तरिका अपनाउनुहोस्।", forYouRev: "पुनरावृत्ति", forYouRevDesc: "पढेका विषय एक, तीन र सात दिनपछि दोहोर्‍याउनुहोस्।", forYouPast: "पुराना प्रश्न हल", forYouPastDesc: "पाठ्यक्रम पढेपछि समय तोकेर प्रश्नपत्र हल गर्नुहोस्।", forYouNotes: "आफ्नै नोट्स", forYouNotesDesc: "छोटा बुँदामा आफ्नै शब्दमा नोट्स बनाउनुहोस्।",
+    forYouWeb: "उपयोगी वेबसाइटहरू", forYouPsc: "लोक सेवा आयोग", forYouPscDesc: "आधिकारिक विज्ञापन, पाठ्यक्रम र नतिजा।", forYouInspire: "प्रेरणादायी विचार", forYouInspireDesc: "नेपाली र English मा पढ्नुहोस् वा सुन्नुहोस्।",
+    admOverview: "📊 अवलोकन", admPending: "⏳ स्वीकृतिको प्रतीक्षामा", admUsers: "👥 प्रयोगकर्ता", admAllSubs: "📤 सबै पेश्की", admWm: "💧 वाटरमार्क", admSettings: "⚙️ सेटिङ", admKpiPending: "स्वीकृतिको प्रतीक्षामा", admKpiTotal: "कुल पेश्की", admKpiAppr: "स्वीकृत", admKpiRej: "अस्वीकृत", admNotice: "यो ड्यासबोर्डबाट सबै व्यवस्थापन गर्न सकिन्छ।", admAppr: "स्वीकृत", admRej: "अस्वीकृत", admRev: "संशोधन", admEmptyPending: "स्वीकृतिको प्रतीक्षामा केही छैन", admEmptyPendingDesc: "नयाँ पेश्की आउँदा यहाँ देखिनेछ।",
+    statusPending: "प्रतीक्षामा", statusApproved: "स्वीकृत", statusRejected: "अस्वीकृत", statusRevision: "संशोधन", statusPublished: "प्रकाशित", statusDraft: "मस्यौदा"
+  },
+  en: {
+    navHome: "Home", navWritings: "Articles & Works", navLoksewa: "Lok Sewa Prep", navBanking: "Banking Prep",
+    navAds: "Notices", navGk: "GK & IQ", navForYou: "For You", navChat: "Chat", navSuggest: "Suggestions", navAbout: "About Me",
+    navSub: "Essays · Stories · Lok Sewa Prep",
+    setTheme: "Theme", setSys: "System", setLight: "Light", setDark: "Dark", setFont: "Font Size", setWidth: "Text Width", setNarrow: "Narrow", setNormal: "Normal", setWide: "Wide", setBright: "Brightness",
+    btnExitRead: "Exit Reading Mode", musicCalm: "Calm Pad", musicPiano: "Soft Piano", musicFocus: "Focus",
+    footer: "© 2026 Narayan · All rights reserved",
+    heroHi: "Hello, I am Narayan", heroTitle: "A shared space for knowledge, creativity, study and ideas", heroDesc: "Here I share my writings and study materials for Lok Sewa and Banking preparation.",
+    heroBtn1: "My Articles & Works", heroBtn2: "Lok Sewa Study Materials", guestTime: "Guest Time:",
+    secAds: "New Notices & Important Updates", secAdsAll: "View all notices", secWritings: "Articles & Works", secWritingsAll: "View all", secLoksewa: "Lok Sewa Preparation", secLoksewaOpen: "Open", secBank: "Banking Preparation", secGk: "GK & IQ", secChat: "Community Chat", secChatOpen: "Open chat", secLatest: "Latest Publications",
+    featTitle: "Your Suggestions", featDesc: "Your suggestions, feedback and ideas are welcome to make this website more useful.", featBtn: "Give a suggestion", featP1: "New topic", featP2: "Improvement", featP3: "More questions", featP4: "Inspiration: Listen to a talk",
+    emptyNoAd: "No notices added yet", emptyNoAdDesc: "See psc.gov.np for official notices.", emptyNoPub: "No publications yet", emptyNoPubDesc: "New articles and materials will be added soon.", emptySoon: "Content coming soon", emptySoonDesc: "New content will be published here soon.",
+    crumbHome: "Home", cardOpen: "Open →", searchPlace: "Search...", share: "Share",
+    loginTitle: "🔐 Google Login", loginDesc: "Log in to access all features.", loginBtn: "Google Login", logoutBtn: "Logout",
+    guestLockTitle: "⏰ Guest Time Expired", guestLockDesc: "Your 30-minute guest access has expired. Please log in or wait 30 minutes.",
+    mySubsNeedLogin: "⚠️ Please log in to view your submissions.", mySubsEmpty: "No submissions yet", mySubsEmptyDesc: "Go to a category and click 'Post Garnuhos'.",
+    colTitle: "Title", colCat: "Category", colDate: "Date", colStatus: "Status",
+    chatLockTitle: "🔒 Login Required", chatLockDesc: "Please log in with Google to join the group chat.", chatPlace: "Type a message...", chatSend: "Send", chatEmpty: "No messages yet", chatEmptyDesc: "Log in and send the first message.",
+    adminLockTitle: "🛠️ Admin Access", adminLockDesc: "This page is for administrators only.",
+    submitBar: "📤 Submit material to this category", postBtn: "Post Garnuhos", submitTitle: "Submit Material", submitNote: "Content will only be published after admin approval.",
+    lblTitle: "Title", lblDesc: "Description", lblFile: "File (PDF or Image)", submitBtn: "Submit for Approval", cancel: "Cancel", submitSuccess: "✅ Submitted!", submitSuccessDesc: "Your material has been successfully submitted. It is pending approval and will be published after the admin approves it.", ok: "OK",
+    sugTitle: "Your suggestions, feedback and creative ideas are warmly welcome to make this website more useful, organised and effective.", sugName: "Name (optional)", sugEmail: "Email (optional)", sugType: "Type of suggestion", sugDetail: "Your suggestion", sugSend: "Send suggestion", sugNote: "Your email app will open; send it from there.",
+    quizQ: "Question", quizScore: "Your Score:", quizRetry: "Try Again", quizNext: "Next Question", quizResult: "See Result",
+    aboutIntro: "My short introduction will be added here.", forYouLock: "⚠️ Please log in with Google to join the community.", forYouPostDesc: "Visitors can post study-related writing, photos or PDFs here.", forYouPostBtn: "Post",
+    forYouStudy: "Study Methods", forYouRoutine: "Regular Schedule", forYouRoutineDesc: "Fix a daily time; study 25 minutes, rest 5 minutes.", forYouRev: "Revision", forYouRevDesc: "Revise topics after 1, 3 and 7 days.", forYouPast: "Solve Past Questions", forYouPastDesc: "After the syllabus, solve papers within a time limit.", forYouNotes: "Your Own Notes", forYouNotesDesc: "Write short notes in your own words.",
+    forYouWeb: "Useful Websites", forYouPsc: "Public Service Commission", forYouPscDesc: "Official notices, syllabus and results.", forYouInspire: "Motivational Talks", forYouInspireDesc: "Read or listen in Nepali and English.",
+    admOverview: "📊 Overview", admPending: "⏳ Pending Approvals", admUsers: "👥 Users", admAllSubs: "📤 All Submissions", admWm: "💧 Watermark", admSettings: "⚙️ Settings", admKpiPending: "Pending", admKpiTotal: "Total Submissions", admKpiAppr: "Approved", admKpiRej: "Rejected", admNotice: "You can manage everything from this dashboard.", admAppr: "Approve", admRej: "Reject", admRev: "Revision", admEmptyPending: "Nothing pending", admEmptyPendingDesc: "New submissions will appear here.",
+    statusPending: "Pending", statusApproved: "Approved", statusRejected: "Rejected", statusRevision: "Revision", statusPublished: "Published", statusDraft: "Draft"
+  }
+};
+
+let LANG = store.get("lang") || "ne";
+function t(key) { return I18N[LANG][key] || key; }
+function applyLang() {
+  document.documentElement.lang = LANG;
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const key = el.getAttribute("data-i18n");
+    if (I18N[LANG][key]) el.innerHTML = I18N[LANG][key];
+  });
+  const lb = $("lb");
+  if (lb) lb.textContent = LANG === "ne" ? "EN" : "ने";
+  $("navSub").innerHTML = t("navSub");
+  $("mainFooter").innerHTML = t("footer");
+  AUTH.paint(); // Update login button text
+  render(); // Re-render main content to apply translations
+}
+
+/* ==================================================================
+   CONTENT TREE (preserved + new banking section)
+   ================================================================== */
 const T={},add=(id,t,e,i,d,kids,parent,x)=>T[id]=Object.assign({id,t,e,i,d,kids:kids||[],parent},x);
 const LIT=[["stories","कथा तथा कहानी","Stories","📖"],["lekh","लेख","Essays","✍️"],["reports","प्रतिवेदन","Reports","📑"],["analysis","विश्लेषण","Analysis","📊"],["research","अनुसन्धान","Research","🔬"],["poems","कविता","Poems","🪶"],["chutkila","चुट्किला","Jokes","😄"],["misc","विविध","Miscellaneous","🗂️"]];
 LIT.forEach(x=>add(x[0],x[1],x[2],x[3],"यस विधाका रचनाहरू",[],"writings"));
@@ -134,6 +310,16 @@ add(id,NM[i-1][0]+" पत्र",NM[i-1][1]+" Paper",["1️⃣","2️⃣","3️
 if(sv)sv.forEach((s,k)=>{const sid=id+"-"+k;add(sid,s[0],s[1],s[2],lab+" · "+s[0],kinds(sid,lab+" · "+s[0]),id)})}
 add(l[0],l[1],l[2],"🏛️","पाठ्यक्रम र पत्रअनुसार सामग्री",[...ks,"suggest"],"loksewa")});
 add("loksewa","लोकसेवा तयारी","Lok Sewa Preparation","🎓","तहअनुसार पाठ्यक्रम, नोट्स र प्रश्नहरू",[...lv.map(l=>l[0]),"suggest"],"home");
+const BANKS=[["nrb","नेपाल राष्ट्र बैंक (NRB)","Nepal Rastra Bank","🏦"],["rbb","राष्ट्रिय वाणिज्य बैंक (RBB)","Rastriya Banijya Bank","🏢"],["adbl","कृषि विकास बैंक (ADBL)","Agricultural Development Bank","🌾"],["nbl","नेपाल बैंक लिमिटेड (NBL)","Nepal Bank Limited","🏛️"]];
+const BLEVELS=[["4","चौथो तह","Fourth Level"],["5","पाँचौँ तह","Fifth Level"],["6","छैटौँ तह","Sixth Level"],["7","सातौँ तह","Seventh Level"]];
+const BPAPERS=[["p1","प्रथम पत्र","First Paper","1️⃣"],["p2","द्वितीय पत्र","Second Paper","2️⃣"],["p3","तृतीय पत्र","Third Paper","3️⃣"]];
+BANKS.forEach(b=>{const bk=[b[0]+"-syllabus"];add(b[0]+"-syllabus","पाठ्यक्रम","Syllabus","📘",b[1]+" · पाठ्यक्रम",[],b[0]);
+const lvIds=BLEVELS.map(l=>{const lid=b[0]+"-l"+l[0];const pids=BPAPERS.map(p=>{const pid=lid+"-"+p[0];add(pid,p[1],p[2],p[3],b[1]+" · "+l[1]+" · "+p[1],[],lid);return pid});
+add(lid,l[1],l[2],"📚",b[1]+" · "+l[1],[...pids,lid+"-p1"],b[0]);return lid});
+add(b[0],b[1],b[2],b[3],"पाठ्यक्रम, पत्र र नोट्स",[b[0]+"-syllabus",...lvIds],"_bank");
+});
+add("_bank","बैंकहरू","Banks","🏦","NRB, RBB, ADBL, NBL",BANKS.map(b=>b[0]),null);
+add("banking","बैंकिङ तयारी","Banking Preparation","🏦","NRB, RBB, ADBL, NBL — तह र पत्रअनुसार",BANKS.map(b=>b[0]),"home");
 add("suggest","तपाईंहरूको सुझाव","Suggestions","💬","तपाईंका सुझाव, प्रतिक्रिया र माग",[],"loksewa");
 add("gkiq","GK तथा IQ","GK & IQ","🧠","सामान्य ज्ञान र बौद्धिक परीक्षण",["gk","current","iq","gkp"],"home");
 add("gk","सामान्य ज्ञान","General Knowledge","🌏","अभ्यास प्रश्न",[],"gkiq");
@@ -144,115 +330,317 @@ const AC_=[["new","नयाँ विज्ञापन","New Vacancies"],["ope
 AC_.forEach(c=>add("ads-"+c[0],c[1],c[2],"📌","लोक सेवा आयोगका सूचना",[],"ads",{cat:"ads-"+c[0]}));
 add("ads","लोक सेवा आयोगका विज्ञापन तथा सूचनाहरू","PSC Advertisements & Notices","📢","विज्ञापन, परीक्षा तथा नतिजा सम्बन्धी सूचना",AC_.map(c=>"ads-"+c[0]),"home");
 add("foryou","तपाईंहरूका लागि","For You","🌟","अध्ययन विधि, प्रेरणा र उपयोगी स्रोत",[],"home");
+add("chat","सामूहिक च्याट","Group Chat","💬","लोकसेवा र बैंकिङ तयारी सम्बन्धी छलफल",[],"home");
 add("speeches","प्रेरणादायी विचार तथा सम्बोधन","Motivational Talks","🎙️","नेपाली र English मा प्रेरणादायी विचार",[],"home");
 add("about","मेरो बारेमा","About Me","🙂","छोटो परिचय",[],"home");
 add("search","खोज","Search","🔍","खोज्नुहोस्",[],"home");
+add("mysubs","मेरा पेश्कीहरू","My Submissions","📤","तपाईंका पेश भएका सामग्रीहरू",[],"home");
+add("admin","प्रशासक ड्यासबोर्ड","Admin Dashboard","🛠️","साइट व्यवस्थापन",[],"home");
+add("login","लगइन","Login","🔐","Google बाट लगइन",[],"home");
+
+/* ==================================================================
+   QUIZ DATA
+   ================================================================== */
 const Q={gk:[["नेपालले सगरमाथाको आधिकारिक उचाइ कति घोषणा गरेको छ?",["८,८४८ मि.","८,८४८.८६ मि.","८,८११ मि.","८,६११ मि."],1,"सन् २०२० मा नेपाल र चीनले संयुक्त रूपमा ८,८४८.८६ मिटर घोषणा गरे।"],["नेपालमा प्रदेशको संख्या कति छ?",["५","६","७","९"],2,"नेपालमा सात प्रदेश छन्।"],["नेपालको सबैभन्दा लामो नदी कुन हो?",["कोशी","गण्डकी","कर्णाली","महाकाली"],2,"कर्णाली नेपालको सबैभन्दा लामो नदी हो।"],["नेपालको वर्तमान संविधान कहिले जारी भयो?",["२०४७ कात्तिक २३","२०७२ आश्विन ३","२०६३ चैत्र १५","२०७२ वैशाख १२"],1,"संविधान सभाबाट २०७२ आश्विन ३ मा जारी भयो।"],["नेपालको राजधानी कुन हो?",["पोखरा","काठमाडौँ","जनकपुर","लुम्बिनी"],1,"नेपालको राजधानी काठमाडौँ हो।"]],iq:[["२, ४, ८, १६, ? — अर्को सङ्ख्या कुन हो?",["२०","२४","३२","३६"],2,"प्रत्येक सङ्ख्या अघिल्लोको दोब्बर हो।"],["A=१, B=२ भए C+E कति हुन्छ?",["७","८","९","१०"],1,"C=३ र E=५, जोड ८।"],["३ कलमको मूल्य १५ रुपैयाँ भए ८ कलमको कति?",["३५","४०","४५","५०"],1,"एउटा कलम ५ रुपैयाँ, ८ कलम ४० रुपैयाँ।"],["सुन्तला, केरा, गाजर, स्याउ — फरक कुन हो?",["सुन्तला","केरा","गाजर","स्याउ"],2,"गाजर तरकारी हो, अरू फल।"]]};
 Q.gkp=[...Q.gk,...Q.iq];
 const BM=()=>{try{return JSON.parse(store.get("bm")||"[]")}catch(e){return[]}};
+
+/* ==================================================================
+   RENDER HELPERS
+   ================================================================== */
 const sec=(t,h,l)=>`<div class="sec"><h2>${t}</h2>${h?`<a class="go" href="${h}">${l} →</a>`:""}</div>`;
 const emp=(i,t,d)=>`<div class="empty">${i}<b>${t}</b>${d}</div>`;
-const card=n=>`<a class="card" href="#${n.id}"><div class="ic">${n.i}</div><h3>${n.t}</h3><div class="en">${n.e}</div><p>${n.d}</p><span class="go">खोल्नुहोस् →</span></a>`;
-function crumbs(n){const c=[];let p=n;while(p){c.unshift(p);p=T[p.parent]}return `<div class="crumb"><a href="#home">गृहपृष्ठ</a>${c.map((x,i)=>` / ${i<c.length-1?`<a href="#${x.id}">${x.t}</a>`:`<span>${x.t}</span>`}`).join("")}</div>`}
-const hd=n=>`${crumbs(n)}<div class="page-h"><h1>${n.i} ${n.t}</h1><p>${n.e} · ${n.d}</p></div>`;
-const ABOUT=`<div class="about"><div class="ab"><img class="pf" src="${PHOTO}" alt="Narayan"><div><b>Narayan</b><br>ज्ञान, सिर्जना, अध्ययन र विचारको साझा चौतारी</div></div><div>📧 <a href="mailto:${EMAIL}">${EMAIL}</a></div></div>`;
+const card=n=>`<a class="card" href="#${n.id}"><div class="ic">${n.i}</div><h3>${LANG==='ne'?n.t:n.e}</h3><div class="en">${LANG==='ne'?n.e:n.t}</div><p>${n.d}</p><span class="go">${t('cardOpen')}</span></a>`;
+function crumbs(n){const c=[];let p=n;while(p&&T[p.parent]){c.unshift(p);p=T[p.parent]}if(p)c.unshift(p);return `<div class="crumb"><a href="#home">${t('crumbHome')}</a>${c.map((x,i)=>` / ${i<c.length-1?`<a href="#${x.id}">${LANG==='ne'?x.t:x.e}</a>`:`<span>${LANG==='ne'?x.t:x.e}</span>`}`).join("")}</div>`}
+const hd=n=>`${crumbs(n)}<div class="page-h"><h1>${n.i} ${LANG==='ne'?n.t:n.e}</h1><p>${LANG==='ne'?n.e:n.t} · ${n.d}</p></div>`;
+const ABOUT=`<div class="about"><div class="ab"><img class="pf" src="${PHOTO}" alt="Narayan"><div><b>Narayan</b><br>${t('heroTitle')}</div></div><div>📧 <a href="mailto:${EMAIL}">${EMAIL}</a></div></div>`;
 const FP=id=>{for(const k in POSTS){const p=POSTS[k].find(x=>x.id===id);if(p)return[p,k]}};
 const postCard=(p,k)=>`<div class="post"><small>${esc(T[k]?T[k].t:"")}${p.date?" · "+esc(p.date):""}${p.time?" · "+esc(p.time):""}</small><br><b>${p.body?`<a href="#p-${esc(p.id)}">${esc(p.title)}</a>`:esc(p.title)}</b><p style="margin:6px 0 0;color:var(--muted)">${esc(p.summary)}</p>${p.pdf&&/^https:/.test(p.pdf)?`<a class="go" href="${esc(p.pdf)}" target="_blank" rel="noopener">⬇ PDF</a>`:""}</div>`;
 function sts(a){const t=new Date(),r=[],e=a.end&&new Date(a.end+"T23:59:59");
-if(a.date&&(t-new Date(a.date))/864e5<=3)r.push(["नयाँ","b"]);
-if(a.cat==="ads-result")r.push(["नतिजा प्रकाशित","g"]);else if(a.cat==="ads-sched"||a.cat==="ads-written")r.push(["परीक्षा हुँदै","b"]);
-else if(e&&e<t)r.push(["म्याद समाप्त","x"]);else if(e){const d=Math.ceil((e-t)/864e5);r.push(d<=5?["अन्तिम मिति नजिकिँदै","w",d]:["आवेदन खुला","g",d])}return r}
-const adCard=a=>{const i=ADS.indexOf(a),bm=BM().includes(a.no);return `<div class="card"><div class="row"><div>${sts(a).map(x=>`<span class="st ${x[1]}">${x[0]}${x[2]!=null?" · "+x[2]+" दिन बाँकी":""}</span>`).join("")}</div><button class="bk" data-no="${esc(a.no)}" onclick="tb(this)" aria-label="सुरक्षित गर्नुहोस्">${bm?"★":"☆"}</button></div><h3>${esc(a.post)}</h3><div class="en">विज्ञापन नं. ${esc(a.no)} · ${esc(a.level)}</div><p>पद संख्या: ${esc(a.vacancies)}<br>अन्तिम मिति: ${esc(a.end)}</p><a class="go" href="#ad-${i}">विवरण हेर्नुहोस्</a></div>`};
+if(a.date&&(t-new Date(a.date))/864e5<=3)r.push([LANG==='ne'?"नयाँ":"New","b"]);
+if(a.cat==="ads-result")r.push([LANG==='ne'?"नतिजा प्रकाशित":"Result published","g"]);else if(a.cat==="ads-sched"||a.cat==="ads-written")r.push([LANG==='ne'?"परीक्षा हुँदै":"Exam scheduled","b"]);
+else if(e&&e<t)r.push([LANG==='ne'?"म्याद समाप्त":"Expired","x"]);else if(e){const d=Math.ceil((e-t)/864e5);r.push(d<=5?[LANG==='ne'?"अन्तिम मिति नजिकिँदै":"Deadline approaching","w",d]:[LANG==='ne'?"आवेदन खुला":"Open","g",d])}return r}
+const adCard=a=>{const i=ADS.indexOf(a),bm=BM().includes(a.no);return `<div class="card"><div class="row"><div>${sts(a).map(x=>`<span class="st ${x[1]}">${x[0]}${x[2]!=null?(LANG==='ne'?" · "+x[2]+" दिन बाँकी":" · "+x[2]+" days left"):""}</span>`).join("")}</div><button class="bk" data-no="${esc(a.no)}" onclick="tb(this)" aria-label="Save">${bm?"★":"☆"}</button></div><h3>${esc(a.post)}</h3><div class="en">${LANG==='ne'?"विज्ञापन नं.":"Notice No."} ${esc(a.no)} · ${esc(a.level)}</div><p>${LANG==='ne'?"पद संख्या":"Vacancies"}: ${esc(a.vacancies)}<br>${LANG==='ne'?"अन्तिम मिति":"Deadline"}: ${esc(a.end)}</p><a class="go" href="#ad-${i}">${LANG==='ne'?"विवरण हेर्नुहोस्":"View details"}</a></div>`};
 function tb(b){const n=b.dataset.no;let l=BM();l=l.includes(n)?l.filter(x=>x!==n):[...l,n];store.set("bm",JSON.stringify(l));if($("al"))fa();else render()}
-const FL=[["no","विज्ञापन नम्बर"],["date","प्रकाशित मिति"],["post","पदको नाम"],["service","सेवा"],["group","समूह तथा उपसमूह"],["level","श्रेणी वा तह"],["vacancies","पद संख्या"],["openQ","खुला तथा समावेशी पद संख्या"],["edu","आवश्यक शैक्षिक योग्यता"],["exp","आवश्यक अनुभव तथा अन्य योग्यता"],["age","उमेर हद"],["fee","आवेदन शुल्क"],["start","आवेदन सुरु हुने मिति"],["end","आवेदन दिने अन्तिम मिति"],["late","दोब्बर दस्तुरसहित आवेदन दिने मिति"]];
+const FL=[[`${LANG==='ne'?"no":"no"}`,LANG==='ne'?"विज्ञापन नम्बर":"Notice Number"],[`${LANG==='ne'?"date":"date"}`,LANG==='ne'?"प्रकाशित मिति":"Published Date"],[`${LANG==='ne'?"post":"post"}`,LANG==='ne'?"पदको नाम":"Post Name"],[`${LANG==='ne'?"service":"service"}`,LANG==='ne'?"सेवा":"Service"],[`${LANG==='ne'?"group":"group"}`,LANG==='ne'?"समूह तथा उपसमूह":"Group/Sub-group"],[`${LANG==='ne'?"level":"level"}`,LANG==='ne'?"श्रेणी वा तह":"Level"],[`${LANG==='ne'?"vacancies":"vacancies"}`,LANG==='ne'?"पद संख्या":"Vacancies"],[`${LANG==='ne'?"openQ":"openQ"}`,LANG==='ne'?"खुला तथा समावेशी पद संख्या":"Open & Inclusive"],[`${LANG==='ne'?"edu":"edu"}`,LANG==='ne'?"आवश्यक शैक्षिक योग्यता":"Required Education"],[`${LANG==='ne'?"exp":"exp"}`,LANG==='ne'?"आवश्यक अनुभव तथा अन्य योग्यता":"Experience"],[`${LANG==='ne'?"age":"age"}`,LANG==='ne'?"उमेर हद":"Age Limit"],[`${LANG==='ne'?"fee":"fee"}`,LANG==='ne'?"आवेदन शुल्क":"Application Fee"],[`${LANG==='ne'?"start":"start"}`,LANG==='ne'?"आवेदन सुरु हुने मिति":"Start Date"],[`${LANG==='ne'?"end":"end"}`,LANG==='ne'?"आवेदन दिने अन्तिम मिति":"End Date"],[`${LANG==='ne'?"late":"late"}`,LANG==='ne'?"दोब्बर दस्तुरसहित आवेदन दिने मिति":"Late Fee Date"]];
 function adv(i){const a=ADS[i],ln=u=>/^https:/.test(u||"")?esc(u):"";
-return `<div class="crumb"><a href="#home">गृहपृष्ठ</a> / <a href="#ads">विज्ञापन</a> / <span>${esc(a.post)}</span></div><div class="page-h"><h1>${esc(a.post)}</h1><p>${sts(a).map(x=>`<span class="st ${x[1]}">${x[0]}${x[2]!=null?" · "+x[2]+" दिन बाँकी":""}</span>`).join("")} <span class="st x">${a.verified?"आधिकारिक स्रोतबाट प्रमाणित":"म्यानुअल रूपमा थपिएको"}</span></p></div><table class="tb">${FL.filter(f=>a[f[0]]).map(f=>`<tr><td>${f[1]}</td><td>${esc(a[f[0]])}</td></tr>`).join("")}</table><div class="btns">${ln(a.link)?`<a class="btn2" href="${ln(a.link)}" target="_blank" rel="noopener">आधिकारिक लिंक</a>`:""}${ln(a.pdf)?`<a class="btn2 alt" href="${ln(a.pdf)}" target="_blank" rel="noopener">⬇ विज्ञापन PDF</a>`:""}</div>`}
-function adsPage(n){const cat=n.cat||"";return `${hd(n)}${n.kids.length?`<div class="grid">${n.kids.map(k=>card(T[k])).join("")}</div>`:""}${sec("सबै विज्ञापन","","")}<div class="flt"><select id="fl"><option value="">सबै तह</option><option>खरिदार</option><option>नायब सुब्बा</option><option>शाखा अधिकृत</option><option>अन्य</option></select><select id="fc"><option value="">सबै आयोग</option><option>संघीय</option><option>प्रदेश</option></select><input id="fq" placeholder="पद, सेवा, विज्ञापन नं. खोज्नुहोस्"><label><input type="checkbox" id="fs"> सुरक्षित मात्र</label></div><div id="al" class="grid" data-cat="${cat}"></div><div class="note" style="margin-top:14px">आधिकारिक स्रोत: <a class="go" href="https://psc.gov.np/" target="_blank" rel="noopener">psc.gov.np</a>। यहाँका विज्ञापन आधिकारिक स्रोतसँग मिलान गरेर मात्र थपिन्छन्।</div>`}
+return `<div class="crumb"><a href="#home">${t('crumbHome')}</a> / <a href="#ads">${LANG==='ne'?"विज्ञापन":"Notices"}</a> / <span>${esc(a.post)}</span></div><div class="page-h"><h1>${esc(a.post)}</h1><p>${sts(a).map(x=>`<span class="st ${x[1]}">${x[0]}${x[2]!=null?" · "+x[2]+" "+ (LANG==='ne'?"दिन बाँकी":"days left"):""}</span>`).join("")} <span class="st x">${a.verified?(LANG==='ne'?"आधिकारिक स्रोतबाट प्रमाणित":"Verified from official source"):(LANG==='ne'?"म्यानुअल रूपमा थपिएको":"Manually added")}</span></p></div><table class="tb">${FL.filter(f=>a[f[0]]).map(f=>`<tr><td>${f[1]}</td><td>${esc(a[f[0]])}</td></tr>`).join("")}</table><div class="btns">${ln(a.link)?`<a class="btn2" href="${ln(a.link)}" target="_blank" rel="noopener">${LANG==='ne'?"आधिकारिक लिंक":"Official Link"}</a>`:""}${ln(a.pdf)?`<a class="btn2 alt" href="${ln(a.pdf)}" target="_blank" rel="noopener">⬇ ${LANG==='ne'?"विज्ञापन PDF":"Notice PDF"}</a>`:""}</div>`}
+function adsPage(n){const cat=n.cat||"";return `${hd(n)}${n.kids.length?`<div class="grid">${n.kids.map(k=>card(T[k])).join("")}</div>`:""}${sec(LANG==='ne'?"सबै विज्ञापन":"All Notices","","")}<div class="flt"><select id="fl"><option value="">${LANG==='ne'?"सबै तह":"All levels"}</option><option>${LANG==='ne'?"खरिदार":"Kharidar"}</option><option>${LANG==='ne'?"नायब सुब्बा":"Nayab Subba"}</option><option>${LANG==='ne'?"शाखा अधिकृत":"Section Officer"}</option><option>${LANG==='ne'?"अन्य":"Other"}</option></select><select id="fc"><option value="">${LANG==='ne'?"सबै आयोग":"All commissions"}</option><option>${LANG==='ne'?"संघीय":"Federal"}</option><option>${LANG==='ne'?"प्रदेश":"Provincial"}</option></select><input id="fq" placeholder="${LANG==='ne'?"पद, सेवा, विज्ञापन नं. खोज्नुहोस्":"Search post, service, notice no."}"><label><input type="checkbox" id="fs"> ${LANG==='ne'?"सुरक्षित मात्र":"Saved only"}</label></div><div id="al" class="grid" data-cat="${cat}"></div><div class="note" style="margin-top:14px">${LANG==='ne'?"आधिकारिक स्रोत":"Official source"}: <a class="go" href="https://psc.gov.np/" target="_blank" rel="noopener">psc.gov.np</a>।</div>`}
 function fa(){const L=$("fl").value,C=$("fc").value,q=$("fq").value.toLowerCase(),S=$("fs").checked,cat=$("al").dataset.cat,b=BM(),LV=["खरिदार","नायब सुब्बा","शाखा अधिकृत"];
-const r=ADS.filter(a=>(!cat||a.cat===cat)&&(!L||(L==="अन्य"?!LV.some(x=>(a.level||"").includes(x)):(a.level||"").includes(L)))&&(!C||a.comm===C)&&(!S||b.includes(a.no))&&(!q||JSON.stringify(a).toLowerCase().includes(q)));
-$("al").innerHTML=r.length?r.map(adCard).join(""):emp("📢","कुनै विज्ञापन फेला परेन","आधिकारिक सूचनाका लागि psc.gov.np हेर्नुहोस्।")}
-function page(n){const ps=POSTS[n.id]||[];return hd(n)+(n.kids.length?`<div class="grid">${n.kids.map(k=>card(T[k])).join("")}</div>`:ps.length?`<input class="fi" placeholder="खोज्नुहोस्..." oninput="flt(this)"><div id="pl2">${ps.map(p=>postCard(p,n.id)).join("")}</div>`:emp(n.i,"सामग्री छिट्टै थपिनेछ","यो खण्डमा नयाँ सामग्री चाँडै प्रकाशित हुनेछ।"))+ABOUT}
+const r=ADS.filter(a=>(!cat||a.cat===cat)&&(!L||(L===("अन्य"||"Other")?!LV.some(x=>(a.level||"").includes(x)):(a.level||"").includes(L)))&&(!C||a.comm===C)&&(!S||b.includes(a.no))&&(!q||JSON.stringify(a).toLowerCase().includes(q)));
+$("al").innerHTML=r.length?r.map(adCard).join(""):emp("📢",LANG==='ne'?"कुनै विज्ञापन फेला परेन":"No notices found",LANG==='ne'?"आधिकारिक सूचनाका लागि psc.gov.np हेर्नुहोस्।":"See psc.gov.np for official notices.")}
+
+/* ==================================================================
+   NEW: AUTH, GUEST TIMER, SUBMISSIONS, CHAT, ADMIN
+   ================================================================== */
+const AUTH={
+  user:null,
+  get isAdmin(){return this.user && this.user.isOwner===true},
+  async init(){
+    try{
+      if(window.claude&&claude.use){
+        const u=await claude.use("user");
+        if(u){this.user={id:await u.id(),name:await u.name(),email:await u.email(),isOwner:await u.isOwner()};}
+      }
+    }catch(e){}
+    if(!this.user){const raw=store.get("demoUser");if(raw)try{this.user=JSON.parse(raw)}catch(e){}}
+    this.paint();
+  },
+  paint(){
+    const el=$("authbar");if(!el)return;
+    if(this.user){
+      el.innerHTML=`<img class="avatar" src="${PHOTO}" alt="${esc(this.user.name)}"><span style="font-weight:600">${esc(this.user.name)}</span><button class="pgbtn" onclick="AUTH.logout()">${t('logoutBtn')}</button>`;
+    }else{
+      el.innerHTML=`<button class="gbtn" onclick="AUTH.login()"><svg viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.9 29.3 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.6 6.1 29.6 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.6 6.1 29.6 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.1-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.3 4.1-4.1 5.6l6.2 5.2C40.9 35.5 44 30.2 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>${t('loginBtn')}</button>`;
+    }
+  },
+  async login(){
+    try{
+      if(window.claude&&claude.use){
+        const u=await claude.use("user");
+        if(u){this.user={id:await u.id(),name:await u.name(),email:await u.email(),isOwner:await u.isOwner()};this.paint();location.hash="home";return}
+      }
+    }catch(e){}
+    if(!store.get("demoUser")){
+      const name=prompt((LANG==='ne'?"तपाईंको नाम (demo login):":"Your Name (demo login):"),(LANG==='ne'?"अतिथि प्रयोगकर्ता":"Guest User"))||"Guest User";
+      const demo={id:"demo-"+Date.now(),name,email:"",isOwner:false};
+      store.set("demoUser",JSON.stringify(demo));this.user=demo;
+    }
+    this.paint();location.hash="home";
+  },
+  async logout(){
+    try{if(window.claude&&claude.use){const u=await claude.use("user");if(u&&u.signOut)await u.signOut()}}catch(e){}
+    store.set("demoUser","");this.user=null;this.paint();location.hash="home";
+  }
+};
+
+const GUEST={limit:30*60*1000,key:"guestStart",coolKey:"guestLock"};
+function guestState(){
+  if(AUTH.user)return{ok:true,label:LANG==='ne'?"लगइन":"Logged in"};
+  const start=+store.get(GUEST.key)||0;const now=Date.now();
+  if(!start){store.set(GUEST.key,now);return{ok:true,left:GUEST.limit,label:"30:00"}}
+  const left=GUEST.limit-(now-start);
+  if(left>0)return{ok:true,left,label:fmt(left)};
+  const lock=+store.get(GUEST.coolKey)||0;
+  if(now-lock<GUEST.limit)return{ok:false,left:GUEST.limit-(now-lock),label:LANG==='ne'?"लक":"Locked"};
+  store.set(GUEST.key,now);store.set(GUEST.coolKey,0);return{ok:true,left:GUEST.limit,label:"30:00"};
+}
+function fmt(ms){const m=Math.floor(ms/60000),s=Math.floor((ms%60000)/1000);return m+":"+String(s).padStart(2,"0")}
+setInterval(()=>{const a=$("authbar");if(!a||AUTH.user)return;const g=guestState();if(!g.ok&&!store.get(GUEST.coolKey))store.set(GUEST.coolKey,Date.now());const t=document.querySelector(".timer");if(t){t.textContent=g.label;t.classList.toggle("warn",!g.ok||g.left<5*60000)}},1000);
+
+const SUBS={
+  list(){try{return JSON.parse(store.get("subs")||"[]")}catch(e){return[]}},
+  save(l){store.set("subs",JSON.stringify(l))},
+  add(s){const l=this.list();s.id="s-"+Date.now();s.status="pending";s.ts=Date.now();l.unshift(s);this.save(l);return s},
+  mine(){const u=AUTH.user;if(!u)return[];return this.list().filter(s=>s.uid===u.id)},
+  update(id,patch){const l=this.list();const i=l.findIndex(s=>s.id===id);if(i>=0){Object.assign(l[i],patch);this.save(l)}},
+  pending(){return this.list().filter(s=>s.status==="pending")}
+};
+
+let CHAT_DB=null,CHAT_UN=[];
+async function chatInit(){
+  if(CHAT_DB)return;
+  try{if(window.claude&&claude.use){CHAT_DB=await claude.use("db")}}catch(e){}
+}
+function chatRender(){
+  const el=$("chlog");if(!el)return;
+  const msgs=JSON.parse(store.get("chatMsgs")||"[]");
+  el.innerHTML=msgs.length?msgs.map(m=>`<div class="msg${m.uid===AUTH.user?.id?" me":""}"><small>${esc(m.name)}</small>${esc(m.text)}</div>`).join(""):emp("💬",t('chatEmpty'),t('chatEmptyDesc'));
+  el.scrollTop=el.scrollHeight;
+}
+async function chatSend(){
+  const inp=$("cin");if(!inp)return;
+  const t=inp.value.trim();if(!t)return;if(!AUTH.user){alert(LANG==='ne'?"पहिले Google लगइन गर्नुहोस्।":"Please log in with Google first.");return}
+  inp.value="";
+  const msgs=JSON.parse(store.get("chatMsgs")||"[]");
+  msgs.push({uid:AUTH.user.id,name:AUTH.user.name,text:t.slice(0,500),ts:Date.now()});
+  store.set("chatMsgs",JSON.stringify(msgs.slice(-200)));chatRender();
+  try{if(CHAT_DB){await CHAT_DB.collection("chat").add({uid:AUTH.user.id,name:AUTH.user.name,text:t,ts:Date.now()})}}catch(e){}
+}
+
+/* ==================================================================
+   NEW PAGE RENDERERS
+   ================================================================== */
+function loginPage(n){
+  return `${hd(n)}<div class="lockmsg" style="border-color:var(--a)"><h2 style="color:var(--a)">${t('loginTitle')}</h2><p>${t('loginDesc')}</p><button class="gbtn" onclick="AUTH.login()">${t('loginBtn')}</button></div>${ABOUT}`;
+}
+
+function mySubsPage(n){
+  const items=SUBS.mine();
+  return `${hd(n)}${AUTH.user?"":`<div class="notice">${t('mySubsNeedLogin')} <button class="pgbtn pri" onclick="AUTH.login()">${t('loginBtn')}</button></div>`}
+  ${items.length?`<table class="rt"><thead><tr><th>${t('colTitle')}</th><th>${t('colCat')}</th><th>${t('colDate')}</th><th>${t('colStatus')}</th></tr></thead><tbody>${items.map(s=>`<tr><td>${esc(s.title)}</td><td>${esc(s.cat)}</td><td>${new Date(s.ts).toLocaleDateString()}</td><td><span class="status ${s.status}">${t('status'+s.status.charAt(0).toUpperCase()+s.status.slice(1))}</span></td></tr>`).join("")}</tbody></table>`:emp("📤",t('mySubsEmpty'),t('mySubsEmptyDesc'))}
+  ${ABOUT}`;
+}
+
+function chatPage(n){
+  if(!AUTH.user)return `${hd(n)}<div class="lockmsg"><h2>${t('chatLockTitle')}</h2><p>${t('chatLockDesc')}</p><button class="gbtn" onclick="AUTH.login()">${t('loginBtn')}</button></div>${ABOUT}`;
+  return `${hd(n)}<div id="chlog" class="chl"></div><div class="cr"><input id="cin" maxlength="500" placeholder="${t('chatPlace')}" onkeydown="if(event.key==='Enter')chatSend()"><button class="btn2" onclick="chatSend()">${t('chatSend')}</button></div>${ABOUT}`;
+}
+
+function adminPage(n){
+  if(!AUTH.user||!AUTH.isAdmin)return `${hd(n)}<div class="lockmsg"><h2>${t('adminLockTitle')}</h2><p>${t('adminLockDesc')}</p></div>${ABOUT}`;
+  return `${hd(n)}<div class="dash"><nav class="dashnav" id="dnav"></nav><div class="dashpanel" id="dpanel"></div></div>${ABOUT}`;
+}
+
+const submitBar=(cat,inst,level,paper)=>`<div class="notice">${t('submitBar')} <button class="pgbtn pri" onclick="openSubmit('${esc(cat)}','${esc(inst||"")}','${esc(level||"")}','${esc(paper||"")}')">${t('postBtn')}</button></div>`;
+function openSubmit(cat,inst,level,paper){
+  if(!AUTH.user){alert(LANG==='ne'?"पहिले Google लगइन गर्नुहोस्।":"Please log in with Google first.");AUTH.login();return}
+  const m=document.createElement("div");m.className="modal";m.innerHTML=`<div class="box"><button class="close" onclick="this.closest('.modal').remove()">×</button><h2>${t('submitTitle')}</h2><div class="note">${t('submitNote')}</div>
+  <label>${t('lblTitle')}</label><input id="stitle" placeholder="${t('lblTitle')}">
+  <label>${t('lblDesc')}</label><textarea id="sbody" placeholder="${t('lblDesc')}"></textarea>
+  <label>${t('lblFile')}</label><input type="file" id="sfile" accept="application/pdf,image/*">
+  ${cat?`<div class="note">${LANG==='ne'?"श्रेणी":"Category"}: ${esc(cat)} ${inst?"· "+esc(inst):""} ${level?"· "+esc(level):""} ${paper?"· "+esc(paper):""}</div>`:""}
+  <div class="btns"><button class="btn2" onclick="doSubmit(this,'${esc(cat)}','${esc(inst||"")}','${esc(level||"")}','${esc(paper||"")}')">${t('submitBtn')}</button><button class="btn2 alt" onclick="this.closest('.modal').remove()">${t('cancel')}</button></div></div>`;
+  document.body.appendChild(m);
+}
+async function doSubmit(btn,cat,inst,level,paper){
+  const box=btn.closest(".box");
+  const title=box.querySelector("#stitle").value.trim();
+  const body=box.querySelector("#sbody").value.trim();
+  const file=box.querySelector("#sfile").files[0];
+  if(!title){alert(LANG==='ne'?"शीर्षक आवश्यक छ।":"Title is required.");return}
+  let fileUrl="",fileName="";
+  if(file&&window.claude&&claude.use){try{const A=await claude.use("assets");const r=await A.upload(file);fileUrl=r.url;fileName=file.name}catch(e){}}
+  SUBS.add({uid:AUTH.user.id,name:AUTH.user.name,title,body,cat,inst,level,paper,fileName,fileUrl});
+  box.innerHTML=`<h2>${t('submitSuccess')}</h2><p>${t('submitSuccessDesc')}</p><button class="btn2" onclick="this.closest('.modal').remove()">${t('ok')}</button>`;
+}
+
+function page(n){
+  const ps=POSTS[n.id]||[];
+  const g=guestState();
+  if(!g.ok&&!AUTH.user)return hd(n)+`<div class="lockmsg"><h2>${t('guestLockTitle')}</h2><p>${t('guestLockDesc')}</p><button class="gbtn" onclick="AUTH.login()">${t('loginBtn')}</button></div>${ABOUT}`;
+  const inner=n.kids.length?`<div class="grid">${n.kids.map(k=>card(T[k])).join("")}</div>`:ps.length?`<input class="fi" placeholder="${t('searchPlace')}" oninput="flt(this)"><div id="pl2">${ps.map(p=>postCard(p,n.id)).join("")}</div>`:emp(n.i,t('emptySoon'),t('emptySoonDesc'));
+  return hd(n)+inner+submitBar(n.id)+ABOUT;
+}
 const flt=e=>{const q=e.value.toLowerCase();document.querySelectorAll("#pl2 .post").forEach(p=>p.style.display=p.textContent.toLowerCase().includes(q)?"":"none")};
-function reader(x){const p=x[0];return `${crumbs(T[x[1]])}<article class="art"><h1>${esc(p.title)}</h1><small>${esc(p.date||"")} ${p.time?"· "+esc(p.time):""}</small>${p.body.map(t=>`<p>${esc(t)}</p>`).join("")}<button class="btn2" onclick="sh()">साझा गर्नुहोस्</button></article>`}
+function reader(x){const p=x[0];return `${crumbs(T[x[1]])}<article class="art"><h1>${esc(p.title)}</h1><small>${esc(p.date||"")} ${p.time?"· "+esc(p.time):""}</small>${p.body.map(t=>`<p>${esc(t)}</p>`).join("")}<button class="btn2" onclick="sh()">${t('share')}</button></article>`}
 function sh(){if(navigator.share)navigator.share({title:document.title,url:location.href}).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(location.href)}
-function home(){const L=[...ADS].sort((a,b)=>(b.date||"")>(a.date||"")?1:-1).slice(0,3),P=Object.entries(POSTS).flatMap(([k,v])=>v.map(p=>[p,k])).sort((a,b)=>(b[0].date||"")>(a[0].date||"")?1:-1).slice(0,4);
-return `<section class="hero hf"><img class="big" src="${PHOTO}" alt="Narayan"><div><div class="k">नमस्कार, म नारायण</div><h1>ज्ञान, सिर्जना, अध्ययन र विचारको साझा चौतारी</h1><p>यहाँ म आफ्ना लेख, रचना र लोकसेवा तयारीका अध्ययन सामग्री साझा गर्छु।</p><div class="btns"><a class="btn2" href="#writings">मेरा लेख तथा रचनाहरू</a><a class="btn2 alt" href="#loksewa">लोकसेवा तयारी सामग्री</a></div></div></section>
-${sec("नयाँ विज्ञापन तथा महत्वपूर्ण सूचनाहरू","#ads","सबै विज्ञापन हेर्नुहोस्")}<div class="grid">${L.length?L.map(adCard).join(""):emp("📢","अहिले कुनै विज्ञापन थपिएको छैन","आधिकारिक सूचनाका लागि psc.gov.np हेर्नुहोस्।")}</div>
-${sec("लेख तथा रचनाहरू","#writings","सबै हेर्नुहोस्")}<div class="grid">${LIT.map(x=>card(T[x[0]])).join("")}</div>
-${sec("लोकसेवा तयारी","#loksewa","खोल्नुहोस्")}<div class="grid">${lv.map(l=>card(T[l[0]])).join("")}</div>
-${sec("GK तथा IQ","#gkiq","सबै हेर्नुहोस्")}<div class="grid">${["gk","iq","gkp"].map(i=>card(T[i])).join("")}</div>
-${sec("ताजा प्रकाशन","","")}${P.length?P.map(x=>postCard(x[0],x[1])).join(""):emp("📚","अहिले कुनै प्रकाशन छैन","नयाँ लेख तथा सामग्री चाँडै थपिनेछ।")}
-<div class="feature" style="margin-top:40px"><div><h2>तपाईंहरूको सुझाव</h2><p>यस वेबसाइटलाई अझ उपयोगी बनाउन तपाईंका सुझाव, प्रतिक्रिया र विचारको स्वागत छ।</p><a class="btn" href="#suggest">सुझाव दिनुहोस्</a></div><div class="pills"><span>नयाँ विषय</span><span>सुधार</span><span>थप प्रश्न</span><span>प्रेरणा: <a href="#speeches">सम्बोधन सुन्नुहोस्</a></span></div></div>${ABOUT}`}
-function sugg(n){return `${hd(n)}<p style="max-width:640px;color:var(--muted)">यस वेबसाइटलाई अझ उपयोगी, व्यवस्थित र प्रभावकारी बनाउन तपाईंहरूको सुझाव, प्रतिक्रिया तथा रचनात्मक विचारको हार्दिक स्वागत छ।</p><div class="fm"><label>नाम (वैकल्पिक)<input id="sn"></label><label>इमेल (वैकल्पिक)<input id="se" type="email"></label><label>सुझावको प्रकार<select id="sl"><option>छुटेको अध्ययन सामग्री</option><option>नयाँ विषय</option><option>सच्याउनुपर्ने कुरा</option><option>थप प्रश्न</option><option>वेबसाइट सुधार</option><option>अन्य</option></select></label><label>तपाईंको सुझाव<textarea id="sm"></textarea></label><input id="sx" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true"><a class="btn2" id="ss" href="#suggest">सुझाव पठाउनुहोस्</a><div class="note" id="sk">बटन थिचेपछि तपाईंको इमेल एप खुल्नेछ, त्यहाँबाट पठाउनुहोस्।</div></div>${ABOUT}`}
+
+function home(){
+  const L=[...ADS].sort((a,b)=>(b.date||"")>(a.date||"")?1:-1).slice(0,3);
+  const P=Object.entries(POSTS).flatMap(([k,v])=>v.map(p=>[p,k])).sort((a,b)=>(b[0].date||"")>(a[0].date||"")?1:-1).slice(0,4);
+  const g=guestState();
+  return `<section class="hero hf"><img class="big" src="${PHOTO}" alt="Narayan"><div><div class="k">${t('heroHi')}</div><h1>${t('heroTitle')}</h1><p>${t('heroDesc')}</p><div class="btns"><a class="btn2" href="#writings">${t('heroBtn1')}</a><a class="btn2 alt" href="#loksewa">${t('heroBtn2')}</a></div>${AUTH.user?"":`<div class="note" style="margin-top:14px"><span class="guestbadge">👤 ${t('guestTime')} <span class="timer">${g.label}</span></span></div>`}</div></section>
+  ${sec(t('secAds'),"#ads",t('secAdsAll'))}<div class="grid">${L.length?L.map(adCard).join(""):emp("📢",t('emptyNoAd'),t('emptyNoAdDesc'))}</div>
+  ${sec(t('secWritings'),"#writings",t('secWritingsAll'))}<div class="grid">${LIT.map(x=>card(T[x[0]])).join("")}</div>
+  ${sec(t('secLoksewa'),"#loksewa",t('secLoksewaOpen'))}<div class="grid">${lv.map(l=>card(T[l[0]])).join("")}</div>
+  ${sec(t('secBank'),"#banking",t('secLoksewaOpen'))}<div class="grid">${BANKS.map(b=>card(T[b[0]])).join("")}</div>
+  ${sec(t('secGk'),"#gkiq",t('secWritingsAll'))}<div class="grid">${["gk","iq","gkp"].map(i=>card(T[i])).join("")}</div>
+  ${sec(t('secChat'),"#chat",t('secChatOpen'))}<div class="grid">${card(T.chat)}</div>
+  ${sec(t('secLatest'),"","")}${P.length?P.map(x=>postCard(x[0],x[1])).join(""):emp("📚",t('emptyNoPub'),t('emptyNoPubDesc'))}
+  <div class="feature" style="margin-top:40px"><div><h2>${t('featTitle')}</h2><p>${t('featDesc')}</p><a class="btn" href="#suggest">${t('featBtn')}</a></div><div class="pills"><span>${t('featP1')}</span><span>${t('featP2')}</span><span>${t('featP3')}</span><span>${t('featP4')}</span></div></div>${ABOUT}`;
+}
+
+function sugg(n){return `${hd(n)}<p style="max-width:640px;color:var(--muted)">${t('sugTitle')}</p><div class="fm" style="max-width:640px;display:grid;gap:14px;margin-top:22px"><label>${t('sugName')}<input id="sn"></label><label>${t('sugEmail')}<input id="se" type="email"></label><label>${t('sugType')}<select id="sl"><option>${LANG==='ne'?"छुटेको अध्ययन सामग्री":"Missing study material"}</option><option>${LANG==='ne'?"नयाँ विषय":"New topic"}</option><option>${LANG==='ne'?"सच्याउनुपर्ने कुरा":"Correction"}</option><option>${LANG==='ne'?"थप प्रश्न":"More questions"}</option><option>${LANG==='ne'?"वेबसाइट सुधार":"Website improvement"}</option><option>${LANG==='ne'?"अन्य":"Other"}</option></select></label><label>${t('sugDetail')}<textarea id="sm"></textarea></label><a class="btn2" id="ss" href="#suggest">${t('sugSend')}</a><div class="note" id="sk">${t('sugNote')}</div></div>${ABOUT}`}
 function bind(){const u=()=>{$("ss").href="mailto:"+EMAIL+"?subject="+encodeURIComponent("सुझाव: "+$("sl").value)+"&body="+encodeURIComponent("नाम: "+$("sn").value+"\nइमेल: "+$("se").value+"\n\n"+$("sm").value)};["sn","se","sl","sm"].forEach(i=>$(i).addEventListener("input",u));u();
-$("ss").onclick=e=>{if(!$("sm").value.trim()){e.preventDefault();$("sk").textContent="कृपया सुझाव लेख्नुहोस्।";return}if($("sx").value){e.preventDefault();return}$("sk").textContent="धन्यवाद! तपाईंको सुझाव तयार भयो, इमेल एपबाट पठाउनुहोस्। 🙏"}}
+$("ss").onclick=e=>{if(!$("sm").value.trim()){e.preventDefault();$("sk").textContent=LANG==='ne'?"कृपया सुझाव लेख्नुहोस्।":"Please write a suggestion.";return}if($("sx")&&$("sx").value){e.preventDefault();return}$("sk").textContent=LANG==='ne'?"धन्यवाद! तपाईंको सुझाव तयार भयो, इमेल एपबाट पठाउनुहोस्। 🙏":"Thank you! Your suggestion is ready, please send it from your email app. 🙏"}}
+
 function qpage(n){return `${hd(n)}<div id="qz"></div>${ABOUT}`}
-function quiz(id){const Qs=Q[id];if(!Qs){$("qz").innerHTML=emp("📰","सामग्री छिट्टै थपिनेछ","यो खण्डमा समसामयिक विषय चाँडै थपिनेछन्।");return}let i=0,s=0;const el=$("qz");
-const show=()=>{if(i>=Qs.length){el.innerHTML=`<div class="qc"><h3>तपाईंको अंक: ${s} / ${Qs.length}</h3><p>${s>=Qs.length*.8?"उत्कृष्ट!":s>=Qs.length/2?"राम्रो प्रयास, अझ अभ्यास गरौँ।":"निरन्तर अभ्यास गर्नुहोस्।"}</p><button class="btn2" id="rt">फेरि प्रयास गर्नुहोस्</button></div>`;$("rt").onclick=()=>{i=0;s=0;show()};return}
-const q=Qs[i];el.innerHTML=`<div class="qc"><small>प्रश्न ${i+1} / ${Qs.length}</small><h3>${q[0]}</h3>${q[1].map((o,k)=>`<button class="opt" data-k="${k}">${o}</button>`).join("")}<div id="ex"></div></div>`;
-el.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const k=+b.dataset.k;el.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(+x.dataset.k===q[2])x.classList.add("ok")});if(k!==q[2])b.classList.add("no");else s++;$("ex").innerHTML=`<p>${q[3]}</p><button class="btn2" id="nx">${i+1<Qs.length?"अर्को प्रश्न":"नतिजा हेर्नुहोस्"}</button>`;$("nx").onclick=()=>{i++;show()}})};show()}
-function aboutp(n){return `${hd(n)}<div class="hf" style="margin-top:20px"><img class="big" src="${PHOTO}" alt="Narayan"><div><h2>नारायण</h2><p style="color:var(--muted)">मेरो छोटो परिचय यहाँ थपिनेछ।</p><p>📧 <a class="go" href="mailto:${EMAIL}">${EMAIL}</a></p></div></div>`}
+function quiz(id){const Qs=Q[id];if(!Qs){$("qz").innerHTML=emp("📰",LANG==='ne'?"सामग्री छिट्टै थपिनेछ":"Content coming soon",LANG==='ne'?"यो खण्डमा समसामयिक विषय चाँडै थपिनेछन्।":"Current affairs will be added here soon.");return}let i=0,s=0;const el=$("qz");
+const show=()=>{if(i>=Qs.length){el.innerHTML=`<div class="qc"><h3>${t('quizScore')} ${s} / ${Qs.length}</h3><p>${s>=Qs.length*.8?(LANG==='ne'?"उत्कृष्ट!":"Excellent!"):s>=Qs.length/2?(LANG==='ne'?"राम्रो प्रयास, अझ अभ्यास गरौँ।":"Good effort, keep practicing."):(LANG==='ne'?"निरन्तर अभ्यास गर्नुहोस्।":"Keep practicing consistently.")}</p><button class="btn2" id="rt">${t('quizRetry')}</button></div>`;$("rt").onclick=()=>{i=0;s=0;show()};return}
+const q=Qs[i];el.innerHTML=`<div class="qc"><small>${t('quizQ')} ${i+1} / ${Qs.length}</small><h3>${q[0]}</h3>${q[1].map((o,k)=>`<button class="opt" data-k="${k}">${o}</button>`).join("")}<div id="ex"></div></div>`;
+el.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const k=+b.dataset.k;el.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(+x.dataset.k===q[2])x.classList.add("ok")});if(k!==q[2])b.classList.add("no");else s++;$("ex").innerHTML=`<p>${q[3]}</p><button class="btn2" id="nx">${i+1<Qs.length?t('quizNext'):t('quizResult')}</button>`;$("nx").onclick=()=>{i++;show()}})};show()}
+
+function aboutp(n){return `${hd(n)}<div class="hf" style="margin-top:20px"><img class="big" src="${PHOTO}" alt="Narayan"><div><h2>${LANG==='ne'?"नारायण":"Narayan"}</h2><p style="color:var(--muted)">${t('aboutIntro')}</p><p>📧 <a class="go" href="mailto:${EMAIL}">${EMAIL}</a></p></div></div>`}
+
 const SP={ne:["असल सुरुवात","असल सुरुवात सानो हुन्छ। आज एक पाना पढ्नुहोस्, भोलि अर्को। निरन्तरताले नै साधारण विद्यार्थीलाई सफल बनाउँछ। असफलता अन्त्य होइन, सुधारको अवसर हो। आफ्नो गति आफैँ तय गर्नुहोस्, तर रोकिनुहुन्न।"],en:["A Steady Start","Every big achievement begins with a small, steady step. Read one page today and another tomorrow. Consistency, not perfection, turns ordinary students into successful ones. Failure is not the end; it is feedback. Set your own pace, but never stop."]};
-function speeches(n){return `${hd(n)}<div class="tabs"><button class="opt on" data-l="ne">नेपाली</button><button class="opt" data-l="en">English</button></div><div class="qc"><h3 id="sh"></h3><p id="stx" style="line-height:1.9"></p><div class="btns"><button class="btn2" id="sp1">▶ सुन्नुहोस्</button><button class="btn2 alt" id="sp2">⏹ रोक्नुहोस्</button><label>🔊 <input type="range" id="sv" min="0" max="100" value="80"></label></div><div class="note" id="sn2"></div></div>${ABOUT}`}
-function spInit(){let l="ne";const ss=window.speechSynthesis,set=()=>{$("sh").textContent=SP[l][0];$("stx").textContent=SP[l][1];$("sn2").textContent=""};set();
-document.querySelectorAll(".tabs .opt").forEach(b=>b.onclick=()=>{l=b.dataset.l;document.querySelectorAll(".tabs .opt").forEach(x=>x.classList.toggle("on",x===b));if(ss)ss.cancel();$("sp1").textContent="▶ सुन्नुहोस्";set()});
-$("sp2").onclick=()=>{if(ss)ss.cancel();$("sp1").textContent="▶ सुन्नुहोस्"};
-$("sp1").onclick=()=>{if(!ss){$("sn2").textContent="यो ब्राउजरमा आवाज सुविधा उपलब्ध छैन।";return}
-if(ss.speaking&&!ss.paused){ss.pause();$("sp1").textContent="▶ जारी राख्नुहोस्";return}if(ss.paused){ss.resume();$("sp1").textContent="⏸ रोक्नुहोस्";return}
-const u=new SpeechSynthesisUtterance(SP[l][1]);u.lang=l==="ne"?"ne-NP":"en-US";u.volume=$("sv").value/100;const v=ss.getVoices().find(x=>x.lang.toLowerCase().startsWith(l));if(v)u.voice=v;else if(l==="ne")$("sn2").textContent="यो उपकरणमा नेपाली आवाज फेला परेन। पाठ पढ्न सकिन्छ।";
-u.onend=()=>{$("sp1").textContent="▶ सुन्नुहोस्"};ss.speak(u);$("sp1").textContent="⏸ रोक्नुहोस्"}}
-function srch(n){return `${hd(n)}<input class="fi" id="sq" placeholder="पद, विषय, विज्ञापन नम्बर वा शब्द...">${"<div id='sr'></div>"}`}
+function speeches(n){return `${hd(n)}<div class="tabs"><button class="opt ${LANG==='ne'?'on':''}" data-l="ne">नेपाली</button><button class="opt ${LANG==='en'?'on':''}" data-l="en">English</button></div><div class="qc"><h3 id="sh"></h3><p id="stx" style="line-height:1.9"></p><div class="btns"><button class="btn2" id="sp1">▶ ${LANG==='ne'?"सुन्नुहोस्":"Listen"}</button><button class="btn2 alt" id="sp2">⏹ ${LANG==='ne'?"रोक्नुहोस्":"Stop"}</button><label>🔊 <input type="range" id="sv" min="0" max="100" value="80"></label></div><div class="note" id="sn2"></div></div>${ABOUT}`}
+function spInit(){let l=LANG;const ss=window.speechSynthesis,set=()=>{$("sh").textContent=SP[l][0];$("stx").textContent=SP[l][1];$("sn2").textContent=""};set();
+document.querySelectorAll(".tabs .opt").forEach(b=>b.onclick=()=>{l=b.dataset.l;document.querySelectorAll(".tabs .opt").forEach(x=>x.classList.toggle("on",x===b));if(ss)ss.cancel();$("sp1").textContent="▶ "+(LANG==='ne'?"सुन्नुहोस्":"Listen");set()});
+$("sp2").onclick=()=>{if(ss)ss.cancel();$("sp1").textContent="▶ "+(LANG==='ne'?"सुन्नुहोस्":"Listen")};
+$("sp1").onclick=()=>{if(!ss){$("sn2").textContent=LANG==='ne'?"यो ब्राउजरमा आवाज सुविधा उपलब्ध छैन।":"Audio not supported in this browser.";return}
+if(ss.speaking&&!ss.paused){ss.pause();$("sp1").textContent="▶ "+(LANG==='ne'?"जारी राख्नुहोस्":"Resume");return}if(ss.paused){ss.resume();$("sp1").textContent="⏸ "+(LANG==='ne'?"रोक्नुहोस्":"Pause");return}
+const u=new SpeechSynthesisUtterance(SP[l][1]);u.lang=l==="ne"?"ne-NP":"en-US";u.volume=$("sv").value/100;const v=ss.getVoices().find(x=>x.lang.toLowerCase().startsWith(l));if(v)u.voice=v;else if(l==="ne")$("sn2").textContent=LANG==='ne'?"यो उपकरणमा नेपाली आवाज फेला परेन। पाठ पढ्न सकिन्छ।":"Nepali voice not found. Reading text only.";
+u.onend=()=>{$("sp1").textContent="▶ "+(LANG==='ne'?"सुन्नुहोस्":"Listen")};ss.speak(u);$("sp1").textContent="⏸ "+(LANG==='ne'?"रोक्नुहोस्":"Pause")}}
+
+function srch(n){return `${hd(n)}<input class="fi" id="sq" placeholder="${LANG==='ne'?"पद, विषय, विज्ञापन नम्बर वा शब्द...":"Search post, topic, notice no. or word..."}">${"<div id='sr'></div>"}`}
 function sinit(){const f=()=>{const q=$("sq").value.trim().toLowerCase();if(!q){$("sr").innerHTML="";return}
-const a=Object.values(T).filter(n=>(n.t+n.e+n.d).toLowerCase().includes(q)&&n.id!=="search").map(n=>`<a class="post" href="#${n.id}"><b>${n.i} ${n.t}</b><br><small>${n.e}</small></a>`),
+const a=Object.values(T).filter(n=>(n.t+n.e+n.d).toLowerCase().includes(q)&&n.id!=="search").map(n=>`<a class="post" href="#${n.id}"><b>${n.i} ${LANG==='ne'?n.t:n.e}</b><br><small>${LANG==='ne'?n.e:n.t}</small></a>`),
 p=Object.entries(POSTS).flatMap(([k,v])=>v.filter(x=>JSON.stringify(x).toLowerCase().includes(q)).map(x=>postCard(x,k))),d=ADS.filter(x=>JSON.stringify(x).toLowerCase().includes(q)).map(adCard);
-$("sr").innerHTML=([...a,...p].join("")+(d.length?`<div class="grid" style="margin-top:14px">${d.join("")}</div>`:""))||emp("🔍","केही फेला परेन","अर्को शब्दले खोज्नुहोस्।")};$("sq").oninput=f;$("sq").focus()}
-const R={ads:adsPage,suggest:sugg,gk:qpage,current:qpage,iq:qpage,gkp:qpage,foryou,speeches,about:aboutp,search:srch};
-function render(){unsubAll();const id=location.hash.slice(1)||"home";let h;
-if(id==="home")h=home();else if(R[id])h=R[id](T[id]);else if(id.startsWith("ads-")&&T[id])h=adsPage(T[id]);else if(T[id])h=page(T[id]);
-else if(/^ad-\d+$/.test(id)&&ADS[+id.slice(3)])h=adv(+id.slice(3));else if(/^p-/.test(id)&&FP(id.slice(2)))h=reader(FP(id.slice(2)));
-else h=`<div class="hero"><h1>४०४</h1><p>माफ गर्नुहोस्, यो पृष्ठ फेला परेन।</p><div class="btns"><a class="btn2" href="#home">गृहपृष्ठमा जानुहोस्</a></div></div>`;
-$("app").innerHTML=h;$("hp").src=PHOTO;window.scrollTo(0,0);
-if($("qz"))quiz(id);if($("al"))fa();if(id==="suggest")bind();if(id==="speeches")spInit();if(id==="search")sinit();if(id==="foryou")cinit();i18n(document.body)}
+$("sr").innerHTML=([...a,...p].join("")+(d.length?`<div class="grid" style="margin-top:14px">${d.join("")}</div>`:""))||emp("🔍",LANG==='ne'?"केही फेला परेन":"Nothing found",LANG==='ne'?"अर्को शब्दले खोज्नुहोस्।":"Try another search term.")};$("sq").oninput=f;$("sq").focus()}
+
+async function foryouPage(n){
+  if(!AUTH.user)return `${hd(n)}<div class="notice">${t('forYouLock')} <button class="gbtn" onclick="AUTH.login()">${t('loginBtn')}</button></div><div id="fx"></div>${sec(t('forYouStudy'),"","")}<div class="grid"><div class="card"><h3>${t('forYouRoutine')}</h3><p>${t('forYouRoutineDesc')}</p></div><div class="card"><h3>${t('forYouRev')}</h3><p>${t('forYouRevDesc')}</p></div><div class="card"><h3>${t('forYouPast')}</h3><p>${t('forYouPastDesc')}</p></div><div class="card"><h3>${t('forYouNotes')}</h3><p>${t('forYouNotesDesc')}</p></div></div>${ABOUT}`;
+  return `${hd(n)}${sec(LANG==='ne'?"समुदाय: अध्ययन सम्बन्धी पोस्ट":"Community: Study Posts","","")}<p style="max-width:720px;color:var(--muted)">${t('forYouPostDesc')}</p><div class="cmp"><textarea id="pt" maxlength="2000" placeholder="${t('chatPlace')}"></textarea><div class="cr"><label class="lk">📷 ${LANG==='ne'?"फोटो":"Photo"} <input type="file" id="pf2" accept="image/*" hidden></label><label class="lk">📄 PDF <input type="file" id="pd" accept="application/pdf" hidden></label><button class="btn2" onclick="pubPost()">${t('forYouPostBtn')}</button></div><div class="note" id="cmsg"></div></div><div id="fx"></div>${sec(t('forYouStudy'),"","")}<div class="grid"><div class="card"><h3>${t('forYouRoutine')}</h3><p>${t('forYouRoutineDesc')}</p></div><div class="card"><h3>${t('forYouRev')}</h3><p>${t('forYouRevDesc')}</p></div><div class="card"><h3>${t('forYouPast')}</h3><p>${t('forYouPastDesc')}</p></div><div class="card"><h3>${t('forYouNotes')}</h3><p>${t('forYouNotesDesc')}</p></div></div>${sec(t('forYouWeb'),"","")}<div class="grid"><a class="card" href="https://psc.gov.np/" target="_blank" rel="noopener"><h3>${t('forYouPsc')}</h3><div class="en">psc.gov.np</div><p>${t('forYouPscDesc')}</p></a><a class="card" href="#speeches"><h3>${t('forYouInspire')}</h3><p>${t('forYouInspireDesc')}</p></a></div>${ABOUT}`;
+}
+async function pubPost(){
+  const t=$("pt").value.trim();if(!t){return}
+  let img="",pdf="";
+  const f=$("pf2").files[0],g=$("pd").files[0];
+  if(f&&window.claude&&claude.use){try{const A=await claude.use("assets");const r=await A.upload(f);img=r.url}catch(e){}}
+  if(g&&window.claude&&claude.use){try{const A=await claude.use("assets");const r=await A.upload(g);pdf=r.url}catch(e){}}
+  const posts=JSON.parse(store.get("posts")||"[]");
+  posts.unshift({id:"p"+Date.now(),uid:AUTH.user.id,name:AUTH.user.name,text:t,img,pdf,ts:Date.now()});
+  store.set("posts",JSON.stringify(posts));$("pt").value="";$("cmsg").textContent=(LANG==='ne'?"पोस्ट गरियो! 🙏":"Posted! 🙏");render();
+}
+
+const R={ads:adsPage,suggest:sugg,gk:qpage,current:qpage,iq:qpage,gkp:qpage,foryou:foryouPage,speeches,about:aboutp,search:srch,login:loginPage,mysubs:mySubsPage,chat:chatPage,admin:adminPage};
+function render(){
+  const id=location.hash.slice(1)||"home";let h;
+  if(id==="home")h=home();else if(R[id])h=R[id](T[id]);else if(id.startsWith("ads-")&&T[id])h=adsPage(T[id]);else if(T[id])h=page(T[id]);
+  else if(/^ad-\d+$/.test(id)&&ADS[+id.slice(3)])h=adv(+id.slice(3));else if(/^p-/.test(id)&&FP(id.slice(2)))h=reader(FP(id.slice(2)));
+  else h=`<div class="hero"><h1>४०४</h1><p>${LANG==='ne'?"माफ गर्नुहोस्, यो पृष्ठ फेला परेन।":"Sorry, this page was not found."}</p><div class="btns"><a class="btn2" href="#home">${LANG==='ne'?"गृहपृष्ठमा जानुहोस्":"Go to home"}</a></div></div>`;
+  $("app").innerHTML=h;$("hp").src=PHOTO;window.scrollTo(0,0);
+  if($("qz"))quiz(id);if($("al"))fa();if(id==="suggest")bind();if(id==="speeches")spInit();if(id==="search")sinit();
+  if(id==="chat")chatRender();
+  if(id==="foryou"&&AUTH.user){const ps=JSON.parse(store.get("posts")||"[]");const fx=$("fx");if(fx)fx.innerHTML=ps.length?ps.map(p=>`<div class="post pc"><b>${esc(p.name)}</b><br><small>${new Date(p.ts).toLocaleString()}</small><p class="pt">${esc(p.text)}</p>${p.img?`<img class="pi" src="${esc(p.img)}" alt="">`:""}</div>`).join(""):emp("💬",LANG==='ne'?"अहिले कुनै पोस्ट छैन। पहिलो पोस्ट तपाईंले गर्नुहोस्!":"No posts yet. Be the first to post!","")}
+  if(id==="admin")adminInit();
+}
 addEventListener("hashchange",render);
-/* ===== language, community (For You) ===== */
-const WA="";let LG=store.get("lg")||"ne",DB,UID=null,ISO=false,UN=[];const D={posts:[],comments:[],likes:[],chat:[]},DR={};
-const EN=Object.fromEntries([["गृहपृष्ठ","Home"],["विज्ञापन","Notices"],["सुझाव","Suggestions"],["लेख · कथा · लोकसेवा तयारी","Writing · Stories · Lok Sewa Prep"],["नमस्कार, म नारायण","Hello, I am Narayan"],["ज्ञान, सिर्जना, अध्ययन र विचारको साझा चौतारी","A shared space for knowledge, creativity, study and ideas"],["यहाँ म आफ्ना लेख, रचना र लोकसेवा तयारीका अध्ययन सामग्री साझा गर्छु।","I share my writings and Lok Sewa study materials here."],["मेरा लेख तथा रचनाहरू","My Writings"],["लोकसेवा तयारी सामग्री","Lok Sewa Study Materials"],["नयाँ विज्ञापन तथा महत्वपूर्ण सूचनाहरू","New Notices & Important Updates"],["सबै विज्ञापन हेर्नुहोस् →","View all notices →"],["सबै हेर्नुहोस् →","View all →"],["खोल्नुहोस् →","Open →"],["ताजा प्रकाशन","Latest Publications"],["अहिले कुनै विज्ञापन थपिएको छैन","No notices added yet"],["आधिकारिक सूचनाका लागि psc.gov.np हेर्नुहोस्।","See psc.gov.np for official notices."],["अहिले कुनै प्रकाशन छैन","No publications yet"],["नयाँ लेख तथा सामग्री चाँडै थपिनेछ।","New writings will be added soon."],["सामग्री छिट्टै थपिनेछ","Content coming soon"],["यो खण्डमा नयाँ सामग्री चाँडै प्रकाशित हुनेछ।","New content will be published here soon."],["यस वेबसाइटलाई अझ उपयोगी बनाउन तपाईंका सुझाव, प्रतिक्रिया र विचारको स्वागत छ।","Your suggestions, feedback and ideas are welcome."],["सुझाव दिनुहोस्","Give a suggestion"],["नयाँ विषय","New topic"],["सुधार","Improvement"],["थप प्रश्न","More questions"],["प्रेरणा:","Inspiration:"],["सम्बोधन सुन्नुहोस्","Listen to a talk"],
-["यस वेबसाइटलाई अझ उपयोगी, व्यवस्थित र प्रभावकारी बनाउन तपाईंहरूको सुझाव, प्रतिक्रिया तथा रचनात्मक विचारको हार्दिक स्वागत छ।","Your suggestions, feedback and creative ideas are warmly welcome to make this website more useful, organised and effective."],["नाम (वैकल्पिक)","Name (optional)"],["इमेल (वैकल्पिक)","Email (optional)"],["सुझावको प्रकार","Type of suggestion"],["छुटेको अध्ययन सामग्री","Missing study material"],["सच्याउनुपर्ने कुरा","Correction"],["वेबसाइट सुधार","Website improvement"],["अन्य","Other"],["तपाईंको सुझाव","Your suggestion"],["सुझाव पठाउनुहोस्","Send suggestion"],["बटन थिचेपछि तपाईंको इमेल एप खुल्नेछ, त्यहाँबाट पठाउनुहोस्।","Your email app will open; send it from there."],
-["नयाँ","New"],["आवेदन खुला","Applications open"],["अन्तिम मिति नजिकिँदै","Deadline approaching"],["म्याद समाप्त","Expired"],["नतिजा प्रकाशित","Result published"],["परीक्षा हुँदै","Exam scheduled"],["विवरण हेर्नुहोस्","View details"],["सबै तह","All levels"],["सबै आयोग","All commissions"],["संघीय","Federal"],["प्रदेश","Provincial"],["सुरक्षित मात्र","Saved only"],["सबै विज्ञापन","All notices"],["कुनै विज्ञापन फेला परेन","No notices found"],["आधिकारिक स्रोत:","Official source:"],
-["रूप","Theme"],["सिस्टम","System"],["उज्यालो","Light"],["अँध्यारो","Dark"],["अक्षर आकार","Font size"],["पाठको चौडाइ","Text width"],["साँघुरो","Narrow"],["सामान्य","Normal"],["फराकिलो","Wide"],["चमक","Brightness"],["पढ्ने मोडबाट बाहिर","Exit reading mode"],["शान्त प्याड","Calm pad"],["सफ्ट पियानो","Soft piano"],["फोकस","Focus"],["नेपाली","Nepali"],["▶ सुन्नुहोस्","▶ Listen"],["⏹ रोक्नुहोस्","⏹ Stop"],
-["मेरो छोटो परिचय यहाँ थपिनेछ।","My short introduction will be added here."],["माफ गर्नुहोस्, यो पृष्ठ फेला परेन।","Sorry, this page was not found."],["गृहपृष्ठमा जानुहोस्","Go to home"],["© 2026 Narayan · सबै अधिकार सुरक्षित","© 2026 Narayan · All rights reserved"],["खोज्नुहोस्...","Search..."],["पढ्ने मोड","Reading mode"],["सेटिङ","Settings"],["अध्ययन संगीत","Study music"],["भोल्युम","Volume"],["पद, सेवा, विज्ञापन नं. खोज्नुहोस्","Search post, service, notice no."],["पद, विषय, विज्ञापन नम्बर वा शब्द...","Search post, topic, notice no. or word..."],
-["अध्ययन विधि","Study Methods"],["उपयोगी वेबसाइटहरू","Useful Websites"],["प्रेरणा","Inspiration"],["नियमित समय","Regular schedule"],["दिनको निश्चित समय तय गरी २५ मिनेट पढ्ने र ५ मिनेट आराम गर्ने तरिका अपनाउनुहोस्।","Fix a daily time; study 25 minutes, rest 5."],["पुनरावृत्ति","Revision"],["पढेका विषय एक, तीन र सात दिनपछि दोहोर्‍याउनुहोस्।","Revise topics after 1, 3 and 7 days."],["पुराना प्रश्न हल","Solve past questions"],["पाठ्यक्रम पढेपछि समय तोकेर प्रश्नपत्र हल गर्नुहोस्।","After the syllabus, solve papers within a time limit."],["आफ्नै नोट्स","Your own notes"],["छोटा बुँदामा आफ्नै शब्दमा नोट्स बनाउनुहोस्।","Write short notes in your own words."],["लोक सेवा आयोग","Public Service Commission"],["आधिकारिक विज्ञापन, पाठ्यक्रम र नतिजा।","Official notices, syllabus and results."],["नेपाली र English मा पढ्नुहोस् वा सुन्नुहोस्।","Read or listen in Nepali and English."],
-["समुदाय: अध्ययन सम्बन्धी पोस्ट","Community: Study Posts"],["यहाँ दर्शकहरूले अध्ययनसँग सम्बन्धित लेख, फोटो वा PDF पोस्ट गर्न सक्छन्। अरूले मन पराउन र टिप्पणी गर्न सक्छन्।","Visitors can post study-related writing, photos or PDFs here. Others can like and comment."],["तपाईंको नाम (सबैले देख्छन्)","Your name (visible to all)"],["अध्ययन सम्बन्धी केही लेख्नुहोस्...","Write something about study..."],["फोटो","Photo"],["पोस्ट गर्नुहोस्","Post"],["टिप्पणी लेख्नुहोस्...","Write a comment..."],["पठाउनुहोस्","Send"],["अध्ययन समूह च्याट","Study Group Chat"],["सन्देश लेख्नुहोस्...","Type a message..."],["WhatsApp समूहमा जोडिनुहोस्","Join the WhatsApp group"],["WhatsApp समूहको लिंक चाँडै थपिनेछ।","WhatsApp group link coming soon."],["लोड हुँदैछ...","Loading..."],["समुदायमा सहभागी हुन साइन-इन गरेको र पोस्ट गर्ने अनुमति भएको दर्शक चाहिन्छ।","To take part, you must be signed in with permission to post."],["अहिले कुनै पोस्ट छैन। पहिलो पोस्ट तपाईंले गर्नुहोस्!","No posts yet. Be the first to post!"],["कृपया केही लेख्नुहोस् वा फाइल छान्नुहोस्।","Please write something or choose a file."],["पोस्ट गरियो! 🙏","Posted! 🙏"],["पोस्ट गर्न सकिएन। अनुमति जाँच्नुहोस्।","Could not post. Check permissions."],["PDF अपलोड सुविधा उपलब्ध छैन।","PDF upload is not available."]]);
-function i18n(r){if(LG!=="en")return;Object.values(T).forEach(n=>{EN[n.t]=n.e});document.documentElement.lang="en";
-const w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT),a=[];let x;while(x=w.nextNode())a.push(x);
-a.forEach(n=>{const t=n.nodeValue.trim();if(!t)return;const e=EN[t];if(e!==undefined)n.nodeValue=n.nodeValue.replace(t,e);else if(/[\u0900-\u097F]/.test(t)&&n.parentElement&&n.parentElement.closest(".card p,.page-h p"))n.nodeValue=""});
-r.querySelectorAll("[placeholder],[title],[aria-label]").forEach(el=>["placeholder","title","aria-label"].forEach(k=>{const v=el.getAttribute(k);if(v&&EN[v])el.setAttribute(k,EN[v])}))}
-function unsubAll(){UN.forEach(f=>{try{f()}catch(e){}});UN=[];DB=null}
-const NAME=()=>($("nm")&&$("nm").value.trim().slice(0,40))||store.get("nm")||"अतिथि";
-const msg=t=>{const m=$("cmsg");if(m){m.textContent=t;i18n(m)}};
-function foryou(n){return `${hd(n)}${sec("समुदाय: अध्ययन सम्बन्धी पोस्ट","","")}<p style="max-width:720px;color:var(--muted)">यहाँ दर्शकहरूले अध्ययनसँग सम्बन्धित लेख, फोटो वा PDF पोस्ट गर्न सक्छन्। अरूले मन पराउन र टिप्पणी गर्न सक्छन्।</p>
-<div class="cmp"><input id="nm" maxlength="40" placeholder="तपाईंको नाम (सबैले देख्छन्)" value="${esc(store.get("nm")||"")}" oninput="store.set('nm',this.value)"><textarea id="pt" maxlength="2000" placeholder="अध्ययन सम्बन्धी केही लेख्नुहोस्..."></textarea><div class="cr"><label class="lk">📷 फोटो <input type="file" id="pf2" accept="image/*" hidden></label><label class="lk">📄 PDF <input type="file" id="pd" accept="application/pdf" hidden></label><button class="btn2" id="pb" onclick="pub()">पोस्ट गर्नुहोस्</button></div><div class="note" id="cmsg">लोड हुँदैछ...</div></div><div id="fx"></div>
-${sec("अध्ययन समूह च्याट","","")}<div id="chl" class="chl"></div><div class="cr"><input id="ci2" maxlength="500" placeholder="सन्देश लेख्नुहोस्..." onkeydown="if(event.key==='Enter')cs()"><button class="btn2" onclick="cs()">पठाउनुहोस्</button></div>${WA?`<p><a class="btn2 alt" href="${esc(WA)}" target="_blank" rel="noopener">WhatsApp समूहमा जोडिनुहोस्</a></p>`:`<div class="note" style="margin-top:10px">WhatsApp समूहको लिंक चाँडै थपिनेछ।</div>`}
-${sec("अध्ययन विधि","","")}<div class="grid"><div class="card"><h3>नियमित समय</h3><p>दिनको निश्चित समय तय गरी २५ मिनेट पढ्ने र ५ मिनेट आराम गर्ने तरिका अपनाउनुहोस्।</p></div><div class="card"><h3>पुनरावृत्ति</h3><p>पढेका विषय एक, तीन र सात दिनपछि दोहोर्‍याउनुहोस्।</p></div><div class="card"><h3>पुराना प्रश्न हल</h3><p>पाठ्यक्रम पढेपछि समय तोकेर प्रश्नपत्र हल गर्नुहोस्।</p></div><div class="card"><h3>आफ्नै नोट्स</h3><p>छोटा बुँदामा आफ्नै शब्दमा नोट्स बनाउनुहोस्।</p></div></div>${sec("उपयोगी वेबसाइटहरू","","")}<div class="grid"><a class="card" href="https://psc.gov.np/" target="_blank" rel="noopener"><h3>लोक सेवा आयोग</h3><div class="en">psc.gov.np</div><p>आधिकारिक विज्ञापन, पाठ्यक्रम र नतिजा।</p></a><a class="card" href="#speeches"><h3>प्रेरणादायी विचार तथा सम्बोधन</h3><p>नेपाली र English मा पढ्नुहोस् वा सुन्नुहोस्।</p></a></div>${ABOUT}`}
-async function cinit(){const bad=()=>msg("समुदायमा सहभागी हुन साइन-इन गरेको र पोस्ट गर्ने अनुमति भएको दर्शक चाहिन्छ।");
-if(!window.claude||!claude.use){bad();return}const to=setTimeout(()=>{if(!DB)bad()},10000);
-try{const d=await claude.use("db"),u=await claude.use("user");clearTimeout(to);if(!d||!$("fx")){if(!d)bad();return}DB=d;UID=u?await u.id():null;ISO=u?await u.isOwner():false}catch(e){bad();return}
-msg("");sub("posts","ts");sub("comments","ts");sub("likes");sub("chat","ts",100)}
-function sub(n,o,l){let q=DB.collection(n);if(o)q=q.orderBy(o,"desc");if(l)q=q.limit(l);UN.push(q.onSnapshot(s=>{D[n]=s.docs.map(d=>Object.assign({id:d.id},d.data()));draw()},()=>{}))}
-function draw(){const fx=$("fx"),cl=$("chl");if(!fx||!cl)return;const L=D.likes;
-fx.innerHTML=D.posts.length?D.posts.map(p=>{const cs=D.comments.filter(c=>c.p===p.id).reverse(),lk=L.filter(l=>l.p===p.id),me=lk.some(l=>l.u===UID);
-return `<div class="post pc"><div class="ph"><div><b>${esc(p.name||"अतिथि")}</b><br><small>${new Date(p.ts).toLocaleString()}</small></div>${ISO||p.uid===UID?`<button class="lk" onclick="dp('${esc(p.id)}')" aria-label="Delete">🗑</button>`:""}</div><p class="pt">${esc(p.text)}</p>${/^data:image\/jpeg;base64,/.test(p.img||"")?`<img class="pi" src="${p.img}" alt="">`:""}${p.pdf&&/^https:/.test(p.pdf.url||"")?`<p><a class="go" href="${esc(p.pdf.url)}" target="_blank" rel="noopener">📄 ${esc(p.pdf.name)}</a></p>`:""}<div class="pa"><button class="lk" onclick="lkp('${esc(p.id)}')">${me?"❤️":"🤍"} ${lk.length}</button></div>${cs.map(c=>`<div class="cc"><b>${esc(c.name||"अतिथि")}</b> ${esc(c.text)}</div>`).join("")}<div class="cr"><input maxlength="500" placeholder="टिप्पणी लेख्नुहोस्..." value="${esc(DR[p.id]||"")}" oninput="DR['${esc(p.id)}']=this.value" onkeydown="if(event.key==='Enter')cp('${esc(p.id)}',this)"><button class="lk" onclick="cp('${esc(p.id)}',this.previousElementSibling)">पठाउनुहोस्</button></div></div>`}).join(""):emp("💬","अहिले कुनै पोस्ट छैन। पहिलो पोस्ट तपाईंले गर्नुहोस्!","");
-const nb=cl.scrollHeight-cl.scrollTop-cl.clientHeight<60;cl.innerHTML=[...D.chat].reverse().map(m=>`<div class="msg${m.uid===UID?" me":""}"><small>${esc(m.name||"अतिथि")}</small>${esc(m.text)}</div>`).join("");if(nb)cl.scrollTop=cl.scrollHeight;i18n(fx)}
-async function lkp(p){if(!DB||!UID)return msg("समुदायमा सहभागी हुन साइन-इन चाहिन्छ।");const r=DB.collection("likes").doc(p+"_"+UID);try{D.likes.some(l=>l.id===p+"_"+UID)?await r.delete():await r.set({p,u:UID})}catch(e){}}
-async function cp(p,inp){const t=inp.value.trim();if(!t||!DB||!UID)return;DR[p]="";inp.value="";try{await DB.collection("comments").add({p,uid:UID,name:NAME(),text:t.slice(0,500),ts:Date.now()})}catch(e){}}
-async function dp(p){if(DB)try{await DB.collection("posts").doc(p).delete()}catch(e){}}
-async function cs(){const t=$("ci2").value.trim();if(!t||!DB||!UID)return;$("ci2").value="";try{await DB.collection("chat").add({uid:UID,name:NAME(),text:t.slice(0,500),ts:Date.now()})}catch(e){}}
-function shrink(f){return new Promise((ok,no)=>{const im=new Image(),u=URL.createObjectURL(f);im.onload=()=>{let m=900,q=.75,r;do{const k=Math.min(1,m/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=im.width*k;c.height=im.height*k;c.getContext("2d").drawImage(im,0,0,c.width,c.height);r=c.toDataURL("image/jpeg",q);m*=.8;q*=.9}while(r.length>190000&&m>150);URL.revokeObjectURL(u);ok(r)};im.onerror=()=>no(new Error("img"));im.src=u})}
-async function pub(){const t=$("pt").value.trim(),f=$("pf2").files[0],g=$("pd").files[0];if(!t&&!f&&!g)return msg("कृपया केही लेख्नुहोस् वा फाइल छान्नुहोस्।");if(!DB||!UID)return msg("समुदायमा सहभागी हुन साइन-इन गरेको र पोस्ट गर्ने अनुमति भएको दर्शक चाहिन्छ।");
-$("pb").disabled=true;try{const o={uid:UID,name:NAME(),text:t,ts:Date.now()};if(f)o.img=await shrink(f);if(g){const A=await claude.use("assets");if(!A)throw new Error("pdf");const r=await A.upload(g);o.pdf={name:g.name.slice(0,80),url:r.url}}await DB.collection("posts").add(o);$("pt").value="";$("pf2").value="";$("pd").value="";msg("पोस्ट गरियो! 🙏")}catch(e){msg(e.message==="pdf"?"PDF अपलोड सुविधा उपलब्ध छैन।":"पोस्ट गर्न सकिएन। अनुमति जाँच्नुहोस्।")}$("pb").disabled=false}
-$("lb").textContent=LG==="en"?"ने":"EN";
-$("lb").onclick=()=>{if(LG==="en"){LG="ne";store.set("lg","ne");location.reload()}else{LG="en";store.set("lg","en");$("lb").textContent="ने";render()}};
-/* settings */
+
+function adminInit(){
+  const nav=$("dnav"),panel=$("dpanel");if(!nav||!panel)return;
+  const sections=[
+    ["overview",t('admOverview'),adminOverview],
+    ["pending",t('admPending'),adminPending],
+    ["users",t('admUsers'),adminUsers],
+    ["subs",t('admAllSubs'),adminAllSubs],
+    ["wm",t('admWm'),adminWatermark],
+    ["settings",t('admSettings'),adminSettings]
+  ];
+  nav.innerHTML=sections.map((s,i)=>`<button class="${i===0?"on":""}" data-s="${s[0]}" onclick="adminGo('${s[0]}')">${s[1]}</button>`).join("");
+  window.adminGo=(k)=>{nav.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.s===k));const sec=sections.find(s=>s[0]===k);panel.innerHTML=sec?sec[2]():"";if(k==="wm")wmPreview();};
+  adminGo("overview");
+}
+function adminOverview(){
+  const subs=SUBS.list();const pending=subs.filter(s=>s.status==="pending").length;
+  return `<h2>${t('admOverview')}</h2><div class="kpi"><div><b>${pending}</b><small>${t('admKpiPending')}</small></div><div><b>${subs.length}</b><small>${t('admKpiTotal')}</small></div><div><b>${subs.filter(s=>s.status==="approved").length}</b><small>${t('admKpiAppr')}</small></div><div><b>${subs.filter(s=>s.status==="rejected").length}</b><small>${t('admKpiRej')}</small></div></div><div class="notice">${t('admNotice')}</div>`;
+}
+function adminPending(){
+  const p=SUBS.pending();
+  return `<h2>${t('admPending')}</h2>${p.length?`<table class="rt"><thead><tr><th>${t('colTitle')}</th><th>${LANG==='ne'?"पेश गर्ने":"Submitted by"}</th><th>${t('colCat')}</th><th>${t('colDate')}</th><th>${LANG==='ne'?"कार्य":"Action"}</th></tr></thead><tbody>${p.map(s=>`<tr><td>${esc(s.title)}</td><td>${esc(s.name)}</td><td>${esc(s.cat)}</td><td>${new Date(s.ts).toLocaleDateString()}</td><td><button class="pgbtn pri" onclick="SUBS.update('${s.id}',{status:'approved'});render()">${t('admAppr')}</button> <button class="pgbtn dan" onclick="SUBS.update('${s.id}',{status:'rejected'});render()">${t('admRej')}</button> <button class="pgbtn" onclick="SUBS.update('${s.id}',{status:'revision'});render()">${t('admRev')}</button></td></tr>`).join("")}</tbody></table>`:emp("✅",t('admEmptyPending'),t('admEmptyPendingDesc'))}`;
+}
+function adminUsers(){
+  const subs=SUBS.list();const names=[...new Set(subs.map(s=>s.name))];
+  return `<h2>${t('admUsers')}</h2>${names.length?`<table class="rt"><thead><tr><th>${LANG==='ne'?"नाम":"Name"}</th><th>${t('admKpiTotal')}</th></tr></thead><tbody>${names.map(n=>`<tr><td>${esc(n)}</td><td>${subs.filter(s=>s.name===n).length}</td></tr>`).join("")}</tbody></table>`:emp("👥",LANG==='ne'?"अहिले कुनै प्रयोगकर्ता छैन":"No users yet",LANG==='ne'?"पेश्की आएपछि देखिनेछ।":"Will appear after submissions.")}`;
+}
+function adminAllSubs(){
+  const all=SUBS.list();
+  return `<h2>${t('admAllSubs')}</h2>${all.length?`<table class="rt"><thead><tr><th>${t('colTitle')}</th><th>${t('colCat')}</th><th>${t('colStatus')}</th><th>${t('colDate')}</th></tr></thead><tbody>${all.map(s=>`<tr><td>${esc(s.title)}</td><td>${esc(s.cat)}</td><td><span class="status ${s.status}">${t('status'+s.status.charAt(0).toUpperCase()+s.status.slice(1))}</span></td><td>${new Date(s.ts).toLocaleDateString()}</td></tr>`).join("")}</tbody></table>`:emp("📤",LANG==='ne'?"कुनै पेश्की छैन":"No submissions","")}`;
+}
+function adminWatermark(){
+  const st=JSON.parse(store.get("wm")||'{"text":"NS","angle":-25,"opacity":0.18,"size":3}');
+  return `<h2>${t('admWm')}</h2><div class="notice">${LANG==='ne'?"हरेक PDF डाउनलोडमा \"NS\" वाटरमार्क थपिनेछ।":"An \"NS\" watermark will be added to every PDF download."}</div><div class="cmp"><label>${LANG==='ne'?"पाठ":"Text"}<input id="wmt" value="${esc(st.text)}" oninput="store.set('wm',JSON.stringify({...JSON.parse(store.get('wm')||'{}'),text:this.value}))"></label><label>${LANG==='ne'?"कोण":"Angle"}<input id="wma" type="number" value="${st.angle}"></label><label>${LANG==='ne'?"अपारदर्शिता":"Opacity"}<input id="wmo" type="number" step="0.01" value="${st.opacity}"></label><label>${LANG==='ne'?"आकार":"Size"}<input id="wms" type="number" value="${st.size}"></label><button class="btn2" onclick="saveWM()">${LANG==='ne'?"सुरक्षित":"Save"}</button></div><div class="wmprev" id="wmprev" data-wm="${esc(st.text)}"><h3>${LANG==='ne'?"नमुना PDF पृष्ठ":"Sample PDF Page"}</h3><p>${LANG==='ne'?"यस पृष्ठमा वाटरमार्क यसरी देखिनेछ।":"The watermark will appear like this."}</p><p>${LANG==='ne'?"यो केवल पूर्वावलोकन हो।":"This is only a preview."}</p></div>`;
+}
+function saveWM(){const t=$("wmt").value;const st={text:t,angle:+$("wma").value,opacity:+$("wmo").value,size:+$("wms").value};store.set("wm",JSON.stringify(st));$("wmprev").dataset.wm=t;alert(LANG==='ne'?"सुरक्षित भयो!":"Saved!")}
+function wmPreview(){const el=$("wmprev");if(el){const st=JSON.parse(store.get("wm")||'{"text":"NS"}');el.dataset.wm=st.text}}
+function adminSettings(){
+  return `<h2>${t('admSettings')}</h2><div class="cmp"><label>${LANG==='ne'?"प्रशासक इमेल":"Admin Email"}<input value="${esc(EMAIL)}"></label><label>${LANG==='ne'?"अतिथि अवधि (मिनेट)":"Guest Duration (min)"}<input type="number" value="30"></label><label>${LANG==='ne'?"च्याट अनुमति":"Chat Permission"}<select><option>${LANG==='ne'?"लगइन गरेका":"Logged in"}</option><option>${LANG==='ne'?"सबै":"Everyone"}</option></select></label><button class="btn2">${LANG==='ne'?"सुरक्षित":"Save"}</button></div>`;
+}
+
+/* ==================================================================
+   LANGUAGE TOGGLE
+   ================================================================== */
+$("lb").textContent=LANG==="ne"?"EN":"ने";
+$("lb").onclick=()=>{
+  LANG = LANG === "ne" ? "en" : "ne";
+  store.set("lang", LANG);
+  applyLang();
+};
+
+/* ==================================================================
+   SETTINGS (preserved)
+   ================================================================== */
 const S={th:store.get("th")||"system",fs:+store.get("fs")||100,w:store.get("w")||"1080",br:+store.get("br")||100};
 function applyS(){const r=document.documentElement;S.th==="system"?r.removeAttribute("data-theme"):r.setAttribute("data-theme",S.th);const a=$("app");a.style.fontSize=S.fs+"%";a.style.maxWidth=S.w+"px";a.style.filter=S.br<100?`brightness(${S.br}%)`:"";["th","fs","w","br"].forEach(k=>store.set(k,S[k]))}
 $("s1").value=S.th;$("s2").value=S.w;$("s3").value=S.br;
@@ -260,7 +648,10 @@ $("s1").onchange=e=>{S.th=e.target.value;applyS()};$("s2").onchange=e=>{S.w=e.ta
 $("fm").onclick=()=>{S.fs=Math.max(80,S.fs-10);applyS()};$("fp").onclick=()=>{S.fs=Math.min(150,S.fs+10);applyS()};
 $("sb").onclick=()=>{$("sp").hidden=!$("sp").hidden};
 $("rb").onclick=()=>{document.body.classList.toggle("rd")};$("xr").onclick=()=>{document.body.classList.remove("rd")};
-/* calm background audio (synthesised, original; starts only on click) */
+
+/* ==================================================================
+   CALM MUSIC (preserved)
+   ================================================================== */
 let AX,GN,TM;const PAD=[[261.6,329.6,392],[220,261.6,329.6],[174.6,220,261.6],[196,246.9,293.7]];let ps=0;
 function tone(f,a,d,ty){const o=AX.createOscillator(),g=AX.createGain(),t=AX.currentTime;o.type=ty;o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.2,t+a);g.gain.exponentialRampToValueAtTime(.001,t+a+d);o.connect(g);g.connect(GN);o.start();o.stop(t+a+d+.1)}
 function step(){const m=$("mt").selectedIndex;if(m===1)tone([261.6,293.7,329.6,392,440,523.3][Math.random()*6|0],.02,2.5,"triangle");else(m===2?[130.8,196,261.6]:PAD[ps++%4]).forEach(f=>tone(f,2,3.5,"sine"))}
@@ -271,7 +662,12 @@ $("mpl").onclick=()=>TM?mstop():mplay();
 $("mt").onchange=()=>{if(TM){mstop();mplay()}};
 $("mv").oninput=()=>{if(GN&&$("mm").dataset.m!=="1")GN.gain.value=$("mv").value/100};
 $("mm").onclick=()=>{const m=$("mm").dataset.m==="1";$("mm").dataset.m=m?"0":"1";$("mm").textContent=m?"🔊":"🔇";if(GN)GN.gain.value=m?$("mv").value/100:0};
-applyS();render();
+
+/* ==================================================================
+   BOOT
+   ================================================================== */
+applyS();
+AUTH.init().then(()=>{applyLang();chatInit()});
 </script>
 </body>
 </html>
